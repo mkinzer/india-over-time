@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "sikkim_1890",
+    "polity": "sikkim",
+    "name": "Sikkim",
+    "from": 1890,
+    "to": 1947,
+    "control": "subordinate",
+    "overlord": "british-raj",
+    "edge": "line",
+    "confidence": "well-documented",
+    "dateNote": null,
+    "summary": "Himalayan kingdom under British protection.",
+    "sources": [
+     "ADD SOURCE"
+    ],
+    "status": "draft"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "satavahana-dynasty_-70",
+    "polity": "satavahana-dynasty",
+    "name": "Satavahanas",
+    "from": -70,
+    "to": -1,
+    "control": "direct",
+    "overlord": null,
+    "edge": "wide",
+    "confidence": "debated",
+    "dateNote": "Some scholars start the dynasty about 225 BCE.",
+    "summary": "Rulers of the western Deccan known from coins and cave inscriptions.",
+    "sources": [
+     "Bhandare, Early Buddhist Art in Deccan (ORA uuid 4ea809eb-b04d-4767-8bab-94ca294ed136)"
+    ],
+    "status": "draft"
+   }
+  }
+ ]
+}

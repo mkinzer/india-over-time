@@ -1,0 +1,42 @@
+# India over time
+
+Static, interactive map of who controlled what from Afghanistan to Sri Lanka, every 25 years from 600 BCE, ending in 1947.
+Play, pause, step and zoom. Reasoning is in `docs/research-brief.md`; `HANDOFF.md` is the original brief.
+
+## Run and check
+- Serve: `python -m http.server 8733` here (on Michael's PC use the full interpreter path; bare `python` can be a broken stub).
+- Tests: `node --test test/`. Run them after any change to `src/frames.js` or `data/`.
+- Rebuild the data, in this order (sources are not in the repo; see `data/base/ATTRIBUTION.md`):
+  `build_frames.py`, `build_base.py`, `build_physical.py`, `build_colours.py`, `audit_coverage.py`. Each script's header gives its arguments.
+
+## Decided by Michael
+- **Ends at 1947.** This avoids the disputed modern borders and Indian map law. The last frame shows the eve of independence:
+  it reads the data for 1946, because Cliopatria's 1947 rows already show the states after Partition. Add no later frames.
+- **Afghanistan is part of the map**, including in the coverage figures.
+
+## Keep
+- Records have start and end years; frames are sampled from them. Never store one file per frame.
+- Never hand-edit `data/base/`. Corrections go in `data/curated/records.geojson`, follow `schema.json`, and win over base records
+  of the same polity in the same years.
+- Filter out `aggregate: true` records: they duplicate their members.
+- Three kinds of control: direct, subordinate (paler tint of the overlord), contested (stripes).
+- Edge softness is computed at build time in kilometres, never in screen pixels. Coasts stay crisp: blur the polity mask and
+  divide by the same blur of the land mask (see `make_style_preview.py`).
+- Cross-fade between frames, never morph shapes. The new frame fades in on top before the old one fades out, so land that keeps its ruler doesn't flicker.
+- One short note on the opening screen, then details on tap. No repeated disclaimers.
+- No modern borders by default. No colours or period names based on religion. Each state keeps one colour for its whole life.
+- MapLibre GL JS, vendored in `vendor/maplibre/`. No server, tiles or outside requests. The credit line must stay visible.
+- Rejected: historical-basemaps (GPL-3.0, vague labels); tracing Schwartzberg's atlas (needs written permission).
+
+## Next
+1. ~~Working map from the base layer.~~ Done 27 December 2026.
+2. Soft edges, the opening note and the details panel.
+3. Work through `known_issues.csv` (high priority first) and the 13 priority-1 rows of `missing_polities.csv`. Dates marked
+   background or unverified need a source before they go live. Ask Michael about contested calls.
+4. Open https://doi.org/10.7910/DVN/2ES4C1 (India State Story). Check for polygons and the licence. If it has no shapes, trace the
+   1909 Imperial Gazetteer atlas. Add princely states as subordinate, 1800-1947.
+5. Add the remaining missing states, then the optional evidence layer.
+
+## Still open for Michael
+- Title: the page says "India over time", with "from Afghanistan to Sri Lanka" beneath it.
+- Where it should live. It is a local git repository for now and has not been published.

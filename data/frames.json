@@ -1,0 +1,697 @@
+{
+ "note": "No year zero: 25 BCE is followed by 1 CE. The map ends in 1947, on the eve of independence. That frame uses data_year 1946, because the 1947 rows in Cliopatria already show the states after Partition.",
+ "frames": [
+  {
+   "year": -600,
+   "data_year": -600,
+   "label": "c. 600 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -575,
+   "data_year": -575,
+   "label": "c. 575 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -550,
+   "data_year": -550,
+   "label": "c. 550 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -525,
+   "data_year": -525,
+   "label": "c. 525 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -500,
+   "data_year": -500,
+   "label": "c. 500 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -475,
+   "data_year": -475,
+   "label": "c. 475 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -450,
+   "data_year": -450,
+   "label": "c. 450 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -425,
+   "data_year": -425,
+   "label": "c. 425 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -400,
+   "data_year": -400,
+   "label": "c. 400 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -375,
+   "data_year": -375,
+   "label": "c. 375 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -350,
+   "data_year": -350,
+   "label": "c. 350 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -325,
+   "data_year": -325,
+   "label": "c. 325 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -300,
+   "data_year": -300,
+   "label": "c. 300 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -275,
+   "data_year": -275,
+   "label": "c. 275 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -250,
+   "data_year": -250,
+   "label": "c. 250 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -225,
+   "data_year": -225,
+   "label": "c. 225 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -200,
+   "data_year": -200,
+   "label": "c. 200 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -175,
+   "data_year": -175,
+   "label": "c. 175 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -150,
+   "data_year": -150,
+   "label": "c. 150 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -125,
+   "data_year": -125,
+   "label": "c. 125 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -100,
+   "data_year": -100,
+   "label": "c. 100 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -75,
+   "data_year": -75,
+   "label": "c. 75 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -50,
+   "data_year": -50,
+   "label": "c. 50 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": -25,
+   "data_year": -25,
+   "label": "c. 25 BCE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1,
+   "data_year": 1,
+   "label": "c. 1 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 25,
+   "data_year": 25,
+   "label": "c. 25 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 50,
+   "data_year": 50,
+   "label": "c. 50 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 75,
+   "data_year": 75,
+   "label": "c. 75 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 100,
+   "data_year": 100,
+   "label": "c. 100 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 125,
+   "data_year": 125,
+   "label": "c. 125 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 150,
+   "data_year": 150,
+   "label": "c. 150 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 175,
+   "data_year": 175,
+   "label": "c. 175 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 200,
+   "data_year": 200,
+   "label": "c. 200 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 225,
+   "data_year": 225,
+   "label": "c. 225 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 250,
+   "data_year": 250,
+   "label": "c. 250 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 275,
+   "data_year": 275,
+   "label": "c. 275 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 300,
+   "data_year": 300,
+   "label": "c. 300 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 325,
+   "data_year": 325,
+   "label": "c. 325 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 350,
+   "data_year": 350,
+   "label": "c. 350 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 375,
+   "data_year": 375,
+   "label": "c. 375 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 400,
+   "data_year": 400,
+   "label": "c. 400 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 425,
+   "data_year": 425,
+   "label": "c. 425 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 450,
+   "data_year": 450,
+   "label": "c. 450 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 475,
+   "data_year": 475,
+   "label": "c. 475 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 500,
+   "data_year": 500,
+   "label": "c. 500 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 525,
+   "data_year": 525,
+   "label": "c. 525 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 550,
+   "data_year": 550,
+   "label": "c. 550 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 575,
+   "data_year": 575,
+   "label": "c. 575 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 600,
+   "data_year": 600,
+   "label": "c. 600 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 625,
+   "data_year": 625,
+   "label": "c. 625 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 650,
+   "data_year": 650,
+   "label": "c. 650 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 675,
+   "data_year": 675,
+   "label": "c. 675 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 700,
+   "data_year": 700,
+   "label": "c. 700 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 725,
+   "data_year": 725,
+   "label": "c. 725 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 750,
+   "data_year": 750,
+   "label": "c. 750 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 775,
+   "data_year": 775,
+   "label": "c. 775 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 800,
+   "data_year": 800,
+   "label": "c. 800 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 825,
+   "data_year": 825,
+   "label": "c. 825 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 850,
+   "data_year": 850,
+   "label": "c. 850 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 875,
+   "data_year": 875,
+   "label": "c. 875 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 900,
+   "data_year": 900,
+   "label": "c. 900 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 925,
+   "data_year": 925,
+   "label": "c. 925 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 950,
+   "data_year": 950,
+   "label": "c. 950 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 975,
+   "data_year": 975,
+   "label": "c. 975 CE",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1000,
+   "data_year": 1000,
+   "label": "c. 1000",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1025,
+   "data_year": 1025,
+   "label": "c. 1025",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1050,
+   "data_year": 1050,
+   "label": "c. 1050",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1075,
+   "data_year": 1075,
+   "label": "c. 1075",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1100,
+   "data_year": 1100,
+   "label": "c. 1100",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1125,
+   "data_year": 1125,
+   "label": "c. 1125",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1150,
+   "data_year": 1150,
+   "label": "c. 1150",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1175,
+   "data_year": 1175,
+   "label": "c. 1175",
+   "default_edge": "wide"
+  },
+  {
+   "year": 1200,
+   "data_year": 1200,
+   "label": "c. 1200",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1225,
+   "data_year": 1225,
+   "label": "c. 1225",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1250,
+   "data_year": 1250,
+   "label": "c. 1250",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1275,
+   "data_year": 1275,
+   "label": "c. 1275",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1300,
+   "data_year": 1300,
+   "label": "c. 1300",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1325,
+   "data_year": 1325,
+   "label": "c. 1325",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1350,
+   "data_year": 1350,
+   "label": "c. 1350",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1375,
+   "data_year": 1375,
+   "label": "c. 1375",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1400,
+   "data_year": 1400,
+   "label": "c. 1400",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1425,
+   "data_year": 1425,
+   "label": "c. 1425",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1450,
+   "data_year": 1450,
+   "label": "c. 1450",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1475,
+   "data_year": 1475,
+   "label": "c. 1475",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1500,
+   "data_year": 1500,
+   "label": "c. 1500",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1525,
+   "data_year": 1525,
+   "label": "c. 1525",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1550,
+   "data_year": 1550,
+   "label": "c. 1550",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1575,
+   "data_year": 1575,
+   "label": "c. 1575",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1600,
+   "data_year": 1600,
+   "label": "c. 1600",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1625,
+   "data_year": 1625,
+   "label": "c. 1625",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1650,
+   "data_year": 1650,
+   "label": "c. 1650",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1675,
+   "data_year": 1675,
+   "label": "c. 1675",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1700,
+   "data_year": 1700,
+   "label": "c. 1700",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1725,
+   "data_year": 1725,
+   "label": "c. 1725",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1750,
+   "data_year": 1750,
+   "label": "c. 1750",
+   "default_edge": "medium"
+  },
+  {
+   "year": 1775,
+   "data_year": 1775,
+   "label": "1775",
+   "default_edge": "narrow"
+  },
+  {
+   "year": 1800,
+   "data_year": 1800,
+   "label": "1800",
+   "default_edge": "narrow"
+  },
+  {
+   "year": 1825,
+   "data_year": 1825,
+   "label": "1825",
+   "default_edge": "narrow"
+  },
+  {
+   "year": 1850,
+   "data_year": 1850,
+   "label": "1850",
+   "default_edge": "narrow"
+  },
+  {
+   "year": 1875,
+   "data_year": 1875,
+   "label": "1875",
+   "default_edge": "line"
+  },
+  {
+   "year": 1900,
+   "data_year": 1900,
+   "label": "1900",
+   "default_edge": "line"
+  },
+  {
+   "year": 1925,
+   "data_year": 1925,
+   "label": "1925",
+   "default_edge": "line"
+  },
+  {
+   "year": 1947,
+   "data_year": 1946,
+   "label": "1947",
+   "note": "On the eve of independence",
+   "default_edge": "line"
+  }
+ ],
+ "key_moments": {
+  "status": "dates from background knowledge, unverified; optional markers between frames",
+  "items": [
+   {
+    "year": -326,
+    "label": "Alexander campaigns in the Punjab"
+   },
+   {
+    "year": -261,
+    "label": "Ashoka conquers Kalinga"
+   },
+   {
+    "year": 606,
+    "label": "Harsha comes to power"
+   },
+   {
+    "year": 1025,
+    "label": "Mahmud of Ghazni sacks Somnath; Rajendra Chola raids Srivijaya"
+   },
+   {
+    "year": 1192,
+    "label": "Second battle of Tarain"
+   },
+   {
+    "year": 1398,
+    "label": "Timur sacks Delhi"
+   },
+   {
+    "year": 1526,
+    "label": "First battle of Panipat"
+   },
+   {
+    "year": 1565,
+    "label": "Battle of Talikota"
+   },
+   {
+    "year": 1674,
+    "label": "Shivaji crowned"
+   },
+   {
+    "year": 1707,
+    "label": "Death of Aurangzeb"
+   },
+   {
+    "year": 1739,
+    "label": "Nadir Shah sacks Delhi"
+   },
+   {
+    "year": 1757,
+    "label": "Battle of Plassey"
+   },
+   {
+    "year": 1799,
+    "label": "Fall of Tipu Sultan"
+   },
+   {
+    "year": 1818,
+    "label": "End of Peshwa rule"
+   },
+   {
+    "year": 1849,
+    "label": "British annex Punjab"
+   },
+   {
+    "year": 1858,
+    "label": "Company rule passes to the Crown"
+   },
+   {
+    "year": 1947,
+    "label": "Independence and Partition"
+   }
+  ]
+ }
+}
