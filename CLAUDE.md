@@ -45,7 +45,7 @@ Play, pause, step and zoom. Reasoning is in `docs/research-brief.md`; `HANDOFF.m
    `known_issues.csv`; check the sources against scholarly works before publishing. Ask Michael about contested calls.
 4. ~~Princely states.~~ Done 27 December 2026 from OpenHistoricalMap, DataMeet districts and Joppen's 1914 atlas. India State Story was not
    checked: Harvard Dataverse refuses automated requests. Still to do: the `princely-*` rows of `known_issues.csv`.
-5. Add the 27 remaining missing states, then the optional evidence layer.
+5. Add the 25 remaining missing states, then the optional evidence layer.
 
 ## Still open for Michael
 - Title: only the browser tab says "India over time" now.

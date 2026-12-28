@@ -22,7 +22,7 @@ Users can play it as a time-lapse, pause on any frame and zoom in.
 | `data/curated/schema.json` | Schema for corrected or added records |
 | `data/curated/example_records.geojson` | Two example records without shapes |
 | `data/qa/known_issues.csv` | 10 known errors and gaps still open |
-| `data/qa/missing_polities.csv` | 42 states absent from the base layer, ranked 1 to 3; 15 have been added |
+| `data/qa/missing_polities.csv` | 42 states absent from the base layer, ranked 1 to 3; 17 have been added |
 | `data/qa/coverage_by_frame.csv` | Share of land assigned to a named state on each frame |
 | `data/qa/princely_check.csv` | Each princely state's area and its overlap with the 1914 atlas. The expected areas are from background knowledge |
 | `data/evidence/ashokan_edicts.csv` | 32 edict sites; coordinates approximate and unverified |
