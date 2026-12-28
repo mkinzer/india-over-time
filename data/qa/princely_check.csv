@@ -1,0 +1,60 @@
+state,sq_km,expected_sq_km_unverified,ratio,inside_1914_atlas_pct,built_from
+Hyderabad,212894,214000,0.99,92,ohm
+Mysore,79203,76300,1.04,67,ohm
+Travancore,20156,18400,1.1,96,ohm
+Cochin,3188,3500,0.91,96,dist
+Pudukkottai,4847,2850,1.7,37,dist
+Kolhapur,7693,7400,1.04,77,ohm
+Deccan states,20718,,,94,ohm+rest
+Gwalior,73648,64900,1.13,98,dist
+Indore,12313,24600,0.5,93,dist
+Bhopal,18216,17900,1.02,97,dist
+Rewa,31523,33700,0.94,96,dist
+Central India states,79004,,,92,dist+rest
+Jodhpur,92906,90600,1.03,90,dist
+Bikaner,65303,60400,1.08,96,dist
+Jaisalmer,38873,41600,0.93,86,dist
+Jaipur,34099,40300,0.85,99,dist
+Mewar (Udaipur),35396,32900,1.08,95,dist
+Kota,19109,16800,1.14,100,dist
+Bundi,5778,5750,1.0,100,dist
+Alwar,8589,8100,1.06,92,dist
+Bharatpur,5281,5100,1.04,96,dist
+Dholpur,3144,3000,1.05,99,dist
+Karauli,5115,3200,1.6,100,dist
+Tonk,7485,6600,1.13,99,dist
+Sirohi,5311,5080,1.05,62,dist
+Dungarpur,3929,3750,1.05,55,dist
+Banswara,4654,5000,0.93,62,dist
+Pratapgarh,4480,2300,1.95,100,dist
+Baroda,28724,21000,1.37,75,dist
+Kutch,41884,42700,0.98,40,ohm
+Junagadh,8562,8500,1.01,62,dist
+Nawanagar,11274,9800,1.15,48,dist
+Bhavnagar,8588,7400,1.16,64,dist
+Kathiawar states,24641,,,78,dist+rest
+Gujarat states,35379,,,82,dist+rest
+Jammu and Kashmir,185815,209500,0.89,79,ohm
+"Patiala, Nabha and Jind",20416,18900,1.08,58,dist
+Kapurthala,1798,1630,1.1,15,dist
+Faridkot,1536,1660,0.93,62,dist
+Punjab hill states,17958,,,76,dist
+Chamba,6659,8300,0.8,52,dist
+Mandi,4072,4000,1.02,99,dist
+Tehri Garhwal,12241,10900,1.12,79,dist
+Rampur,2684,2300,1.17,21,dist
+Bahawalpur,44769,41200,1.09,88,ohm
+Khairpur,15988,15700,1.02,64,ohm
+Kalat,138697,,,87,ohm
+Kharan,48214,,,94,ohm
+Las Bela,21301,,,59,ohm
+"Chitral, Dir and Swat",38900,,,100,rest
+Sikkim,7118,7300,0.98,80,ohm
+Cooch Behar,3656,3390,1.08,9,dist
+Tripura,10417,10600,0.98,57,ohm
+Khasi states,10491,,,25,ohm
+Manipur,22308,21900,1.02,74,ohm
+Mayurbhanj,10671,11000,0.97,52,dist
+Orissa states,65925,,,80,dist+rest
+Bastar,39577,37500,1.06,74,dist
+Chhattisgarh states,50431,,,59,dist+rest

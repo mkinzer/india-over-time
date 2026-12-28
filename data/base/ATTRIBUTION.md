@@ -10,4 +10,14 @@ entities from 3400BCE to 2024CE. Scientific Data 12, 247 (2025). https://doi.org
 and rounded to 3 decimals; fields renamed; `id`, `polity`, `aggregate`, `spanFrom`, `spanTo`, `region`, `km2` and `label` added. No historical content was changed.
 
 The live site must show this credit, the licence link and a note that changes were made.
-Coast and rivers (`data/derived/`): Natural Earth (public domain). Map library (`vendor/maplibre/`): MapLibre GL JS 6.23.1, BSD-3-Clause.
+Soft edges (`data/derived/bands.json`) are worked out from these outlines and the princely states below.
+
+## Princely states (`data/curated/records.geojson`)
+- **OpenHistoricalMap**, https://www.openhistoricalmap.org/, CC0. Relation numbers are in `scripts/princely_states.py`. Fetched 27 December 2026.
+- **DataMeet India community**, 2011 district shapes, https://github.com/datameet/maps (`Districts/Census_2011`). The repository states CC BY 4.0
+  and the districts folder CC BY 2.5 India; both need credit. Changes: districts merged into states, simplified.
+- **C. Joppen, *Historical Atlas of India* (1914)**, plate 33, public domain, traced in https://github.com/amananandrai/historical-atlas-of-india.
+  Tracing: MIT License, Copyright (c) 2026 Aman Anand Rai. The full licence text is in that repository.
+- Dates: the Wikipedia page listed on each record.
+
+Coast, rivers, today's borders and cities (`data/derived/`): Natural Earth (public domain). Map library (`vendor/maplibre/`): MapLibre GL JS 6.23.1, BSD-3-Clause.

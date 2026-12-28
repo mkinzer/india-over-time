@@ -1,4 +1,4 @@
-> **Original handoff, kept for reference.** Step 1 is done. The map now ends in 1947 and includes Afghanistan, so the frame count and
+> **Original handoff, kept for reference.** Steps 1, 2 and 4 are done. The map now ends in 1947 and includes Afghanistan, so the frame count and
 > the 2025 end date below are out of date. `CLAUDE.md` has the current state.
 
 # Handoff prompt

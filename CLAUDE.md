@@ -7,12 +7,17 @@ Play, pause, step and zoom. Reasoning is in `docs/research-brief.md`; `HANDOFF.m
 - Serve: `python -m http.server 8733` here (on Michael's PC use the full interpreter path; bare `python` can be a broken stub).
 - Tests: `node --test test/`. Run them after any change to `src/frames.js` or `data/`.
 - Rebuild the data, in this order (sources are not in the repo; see `data/base/ATTRIBUTION.md`):
-  `build_frames.py`, `build_base.py`, `build_physical.py`, `build_colours.py`, `audit_coverage.py`. Each script's header gives its arguments.
+  `build_frames.py`, `build_base.py`, `build_physical.py`, `build_colours.py`, `build_princely.py`, `build_bands.py`, `build_modern.py`,
+  `audit_coverage.py`. Each script's header gives its arguments. After any change to a shape or date, rerun `build_bands.py` (about a minute).
 
 ## Decided by Michael
 - **Ends at 1947.** This avoids the disputed modern borders and Indian map law. The last frame shows the eve of independence:
   it reads the data for 1946, because Cliopatria's 1947 rows already show the states after Partition. Add no later frames.
 - **Afghanistan is part of the map**, including in the coverage figures.
+- **Princely states are shown during the Raj**, and under the Company from their treaties on.
+- **Today's borders and cities are a toggle, off by default.** Lines follow who holds the ground, dashed where disputed. This does not match
+  Survey of India maps, so raise it again before publishing (see "Modern borders and Indian map law" in the brief).
+- **Tapping any place shows who held it from 600 BCE to 1947.** It uses every record, not just the 25-year frames.
 
 ## Keep
 - Records have start and end years; frames are sampled from them. Never store one file per frame.
@@ -22,19 +27,20 @@ Play, pause, step and zoom. Reasoning is in `docs/research-brief.md`; `HANDOFF.m
 - Three kinds of control: direct, subordinate (paler tint of the overlord), contested (stripes).
 - Edge softness is computed at build time in kilometres, never in screen pixels. Coasts stay crisp: blur the polity mask and
   divide by the same blur of the land mask (see `make_style_preview.py`).
-- Cross-fade between frames, never morph shapes. The new frame fades in on top before the old one fades out, so land that keeps its ruler doesn't flicker.
+- Cross-fade between frames, never morph shapes. Records on both frames switch buffer in one redraw, and a state's old and new shapes always add
+  up to the same strength, so borders that did not move don't pulse. `edgeFor` in `src/frames.js` must match `edge_for` in `build_bands.py`.
 - One short note on the opening screen, then details on tap. No repeated disclaimers.
-- No modern borders by default. No colours or period names based on religion. Each state keeps one colour for its whole life.
+- No modern borders by default; only through the toggle. No colours or period names based on religion. Each state keeps one colour for its whole life.
 - MapLibre GL JS, vendored in `vendor/maplibre/`. No server, tiles or outside requests. The credit line must stay visible.
 - Rejected: historical-basemaps (GPL-3.0, vague labels); tracing Schwartzberg's atlas (needs written permission).
 
 ## Next
 1. ~~Working map from the base layer.~~ Done 27 December 2026.
-2. Soft edges, the opening note and the details panel.
+2. ~~Soft edges, the opening note and the details panel.~~ Done 27 December 2026, with the toggle and the place timeline.
 3. Work through `known_issues.csv` (high priority first) and the 13 priority-1 rows of `missing_polities.csv`. Dates marked
    background or unverified need a source before they go live. Ask Michael about contested calls.
-4. Open https://doi.org/10.7910/DVN/2ES4C1 (India State Story). Check for polygons and the licence. If it has no shapes, trace the
-   1909 Imperial Gazetteer atlas. Add princely states as subordinate, 1800-1947.
+4. ~~Princely states.~~ Done 27 December 2026 from OpenHistoricalMap, DataMeet districts and Joppen's 1914 atlas. India State Story was not
+   checked: Harvard Dataverse refuses automated requests. Still to do: the `princely-*` and `kashmir-extent` rows of `known_issues.csv`.
 5. Add the remaining missing states, then the optional evidence layer.
 
 ## Still open for Michael
