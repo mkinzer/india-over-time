@@ -4,21 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>India over time</title>
-<meta name="description" content="Who controlled what from Afghanistan to Sri Lanka, 600 BCE to 1947.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
 <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
 <div id="map"></div>
-<header>
-  <h1>India over time</h1>
-  <p>Who controlled what from Afghanistan to Sri Lanka, 600 BCE to 1947. Tap any place to see who held it over time.</p>
-  <div class="tools">
-    <label class="switch"><input id="modern" type="checkbox"><span>Today’s borders and cities</span></label>
-    <button id="about-open" class="text" type="button">About this map</button>
-  </div>
-</header>
 <aside id="panel" aria-label="This place" hidden>
   <button id="panel-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <p id="place"></p>
@@ -32,17 +23,20 @@
 <dialog id="about" aria-labelledby="about-title">
   <h2 id="about-title">Reading this map</h2>
   <p>Before modern surveys, most rulers held towns, routes and revenues rather than lines on a map. Colours fade where their control did, and borders sharpen as surveys and treaties fix them. Plain land was lived in and governed locally, but no state can be placed there with confidence.</p>
-  <p>Paler tints mark states with their own ruler under a larger power, such as the princely states under the British.</p>
-  <details><summary>Sources and credits</summary>
-    <p>Boundaries: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), clipped, simplified and given soft edges.</p>
-    <p>Princely states: <a href="https://www.openhistoricalmap.org/">OpenHistoricalMap</a> (public domain), <a href="https://github.com/datameet/maps">DataMeet India community</a> district shapes (CC BY 4.0), merged and simplified, and C. Joppen’s <i>Historical Atlas of India</i> (1914), traced by <a href="https://github.com/amananandrai/historical-atlas-of-india">amananandrai</a> (MIT licence).</p>
-    <p>Coast, rivers, today’s borders and cities: <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Today’s borders follow who holds the ground, and disputed lines are dashed. Map library: <a href="https://maplibre.org/">MapLibre</a>.</p>
-  </details>
+  <p>Paler tints mark states with their own ruler under a larger power, such as the princely states under the British. Tap any place for its history.</p>
   <form method="dialog"><button class="main">See the map</button></form>
+</dialog>
+<dialog id="sources" aria-labelledby="sources-title">
+  <h2 id="sources-title">Sources</h2>
+  <p>Boundaries: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), clipped, simplified, corrected in places and given soft edges.</p>
+  <p>Princely states, corrections and added states: <a href="https://www.openhistoricalmap.org/">OpenHistoricalMap</a> (public domain), <a href="https://github.com/datameet/maps">DataMeet India community</a> district shapes (CC BY 4.0), merged and simplified, and C. Joppen’s <i>Historical Atlas of India</i> (1914), traced by <a href="https://github.com/amananandrai/historical-atlas-of-india">amananandrai</a> (MIT licence).</p>
+  <p>Coast, rivers, today’s borders and cities: <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Today’s borders follow who holds the ground, and disputed lines are dashed. Map library: <a href="https://maplibre.org/">MapLibre</a>.</p>
+  <form method="dialog"><button class="main">Close</button></form>
 </dialog>
 <div id="dock">
 <section id="controls" aria-label="Timeline">
-  <div class="when"><output id="year" for="slider">&nbsp;</output><span id="note"></span></div>
+  <div class="when"><output id="year" for="slider">&nbsp;</output><span id="note"></span>
+    <label class="switch"><input id="modern" type="checkbox"><span>Today’s borders and cities</span></label></div>
   <div class="row">
     <button id="prev" type="button" aria-label="Previous frame"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24"><path class="i-play" d="M8 5l11 7-11 7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
@@ -51,7 +45,7 @@
     <label class="speed">Speed <select id="speed"><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
   </div>
 </section>
-<footer>Boundaries: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://www.openhistoricalmap.org/">OpenHistoricalMap</a>, <a href="https://github.com/datameet/maps">DataMeet</a> (CC BY 4.0), adapted. Base map: Natural Earth.</footer>
+<footer><button id="sources-open" class="text" type="button">Sources</button></footer>
 </div>
 <p id="error" role="alert" hidden></p>
 <script type="module" src="src/app.js"></script>

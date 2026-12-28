@@ -1,17 +1,17 @@
 name,approx_from,approx_to,region,priority,status
-Ahom kingdom,1228,1826,Assam,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Gujarat Sultanate,1407,1573,Gujarat,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Malwa Sultanate,1401,1562,Malwa,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Gajapati kingdom,1434,1541,Odisha,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Mewar (Sisodia),1326,1818,Rajasthan,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Marwar (Rathore),1459,1818,Rajasthan,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Amber / Jaipur (Kachwaha),1500,1818,Rajasthan,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Eastern Chalukyas of Vengi,624,1070,Andhra,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Western Gangas,350,1000,Karnataka,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Hindu Shahis,850,1026,Gandhara and Punjab,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Travancore (earlier Venad),1729,1949,Kerala,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Kingdom of Kandy,1590,1815,Sri Lanka,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Sikkim,1642,1975,Eastern Himalaya,1,"absent from Cliopatria by name search; dates from background knowledge, unverified"
+Ahom kingdom,1228,1826,Assam,1,added 27 December 2026 (scripts/build_history.py)
+Gujarat Sultanate,1407,1573,Gujarat,1,added 27 December 2026 (scripts/build_history.py)
+Malwa Sultanate,1401,1562,Malwa,1,added 27 December 2026 (scripts/build_history.py)
+Gajapati kingdom,1434,1541,Odisha,1,added 27 December 2026 (scripts/build_history.py)
+Mewar (Sisodia),1326,1818,Rajasthan,1,added 27 December 2026 (scripts/build_history.py)
+Marwar (Rathore),1459,1818,Rajasthan,1,added 27 December 2026 (scripts/build_history.py)
+Amber / Jaipur (Kachwaha),1500,1818,Rajasthan,1,added 27 December 2026 (scripts/build_history.py)
+Eastern Chalukyas of Vengi,624,1070,Andhra,1,added 27 December 2026 (scripts/build_history.py)
+Western Gangas,350,1000,Karnataka,1,added 27 December 2026 (scripts/build_history.py)
+Hindu Shahis,850,1026,Gandhara and Punjab,1,added 27 December 2026 (scripts/build_history.py)
+Travancore (earlier Venad),1729,1949,Kerala,1,added 27 December 2026 (scripts/build_history.py)
+Kingdom of Kandy,1590,1815,Sri Lanka,1,added 27 December 2026 (scripts/build_history.py)
+Sikkim,1642,1975,Eastern Himalaya,1,added 27 December 2026 (scripts/build_history.py)
 Khandesh (Faruqi),1382,1601,Tapti valley,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
 Kalachuris of Tripuri,675,1212,Central India,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
 Garha-Mandla and other Gond kingdoms,1400,1781,Central India,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
@@ -20,8 +20,8 @@ Kingdom of Cochin,1500,1949,Malabar,2,"absent from Cliopatria by name search; da
 Keladi / Ikkeri Nayakas,1499,1763,Karnataka,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
 Bhonsles of Nagpur,1739,1853,Vidarbha,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
 Rohilkhand,1721,1774,Upper Doab,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Bharatpur,1722,1826,Braj,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
-Soomra dynasty,1026,1351,Sindh,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
+Bharatpur,1722,1826,Braj,2,added 27 December 2026 (scripts/build_history.py)
+Soomra dynasty,1026,1351,Sindh,2,added 27 December 2026 (scripts/build_history.py)
 Langah Sultanate of Multan,1445,1526,Multan,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
 Arghun and Tarkhan Sindh,1520,1591,Sindh,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"
 Licchavi Nepal,400,750,Kathmandu valley,2,"absent from Cliopatria by name search; dates from background knowledge, unverified"

@@ -1,5 +1,5 @@
 import * as maplibregl from '../vendor/maplibre/maplibre-gl.mjs';
-import { recordsForYear, edgeFor, unpack, tint, timelineAt, nearestFrame, formatYear, formatSpan, FIRST_YEAR, LAST_YEAR } from './frames.js';
+import { recordsForYear, edgeFor, unpack, tint, timelineAt, nearestFrame, lifetimes, formatYear, formatSpan, FIRST_YEAR, LAST_YEAR } from './frames.js';
 
 const FRAME_MS = 700;           // one frame at normal speed
 const PAPER = '#f4f3ef', SEA = '#dfe8eb', LAND = '#f7f5ee', NEUTRAL = '#d6d3ca';
@@ -23,6 +23,13 @@ const get = async path => {
   return r.json();
 };
 
+/** A tile of diagonal stripes in two colours. */
+function hatch(colours, size = 24) {
+  const rgb = colours.map(c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16))), data = new Uint8Array(size * size * 4);
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) data.set([...rgb[(x + y) % size < size / 2 ? 0 : 1], 255], (y * size + x) * 4);
+  return { width: size, height: size, data };
+}
+
 /** Rings of paper colour that fade the map out before the clipped edge of the data. */
 function veil() {
   const [w, s, e, n] = EDGE, steps = 12;
@@ -36,7 +43,7 @@ function veil() {
 
 function framePadding() {
   const small = innerWidth <= 640;
-  return { top: small ? 118 : 16, left: small ? 4 : 16, right: small ? 4 : 16, bottom: innerHeight - $('dock').getBoundingClientRect().top + 10 };
+  return { top: 16, left: small ? 4 : 16, right: small ? 4 : 16, bottom: innerHeight - $('dock').getBoundingClientRect().top + 10 };
 }
 
 /** The opening note: shown on a first visit, then only when asked for. */
@@ -46,7 +53,7 @@ function openingNote() {
   try { seen = localStorage.getItem(KEY) === '1'; } catch { /* storage blocked: show it */ }
   box.addEventListener('close', () => { try { localStorage.setItem(KEY, '1'); } catch { /* fine */ } });
   box.addEventListener('click', e => { if (e.target === box) box.close(); });
-  $('about-open').addEventListener('click', () => box.showModal());
+  $('sources-open').addEventListener('click', () => $('sources').showModal());
   if (!seen) box.showModal();
 }
 
@@ -56,9 +63,11 @@ async function start() {
   const [timeline, base, curated, bands, colours, cities] = await Promise.all([
     'data/frames.json', 'data/base/cliopatria_south_asia.geojson', 'data/curated/records.geojson', 'data/derived/bands.json',
     'data/derived/colours.json', 'data/derived/cities.geojson'].map(get));
-  const frames = timeline.frames, nameOf = new Map(base.features.map(f => [f.properties.polity, f.properties.name]));
+  const frames = timeline.frames, nameOf = new Map([...base.features, ...curated.features.filter(f => f.geometry)].map(f => [f.properties.polity, f.properties.name]));
+  const life = lifetimes(base.features, curated.features);
   const plain = polity => PALETTE[colours[polity]] ?? NEUTRAL;
-  const colourOf = p => p.control === 'subordinate' ? tint(plain(p.overlord), .58) : plain(p.polity);
+  const colourOf = p => p.control === 'subordinate' ? tint(plain(p.overlord), .58) : plain(p.colour ?? p.polity);
+  const pairOf = p => p.control === 'contested' ? p.claimants.map(plain) : null;
 
   // Each buffer holds one whole frame. A record shows only once it is switched on, so a buffer can fill unseen.
   // Each outline adds strength from `p` (below it) to `a`. `on` fades a record in. `off` fades out one that is being replaced by a
@@ -67,9 +76,11 @@ async function start() {
   const strength = ['case', ['>', off, 0],
     ['-', 1, ['/', ['*', ['-', 1, a], ['-', 1, ['*', off, p]]], ['*', ['-', 1, ['*', off, a]], ['-', 1, p]]]],
     ['/', ['*', on, ['-', a, p]], ['-', 1, ['*', on, p]]]];
+  const stripes = { id: '', type: 'fill', filter: ['has', 'stripe'], paint: { 'fill-pattern': ['get', 'stripe'], 'fill-opacity': strength, 'fill-antialias': false } };
   const border = .6, borderStrength = ['case', ['>', off, 0], ['/', ['*', border, ['-', 1, off]], ['-', 1, ['*', border, off]]], ['*', border, on]];
   const buffer = id => [
-    { id, type: 'fill', source: id, filter: ['has', 'a'], paint: { 'fill-color': ['get', 'fill'], 'fill-opacity': strength, 'fill-antialias': false } },
+    { id, type: 'fill', source: id, filter: ['has', 'fill'], paint: { 'fill-color': ['get', 'fill'], 'fill-opacity': strength, 'fill-antialias': false } },
+    { ...stripes, id: `${id}-stripe`, source: id },
     { id: `${id}-line`, type: 'line', source: id, filter: ['==', ['get', 'line'], true], layout: { 'line-join': 'round' },
       paint: { 'line-color': '#5e6468', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, .5, 7, 1.3], 'line-opacity': borderStrength } }];
   const modern = { source: 'modern', type: 'line', layout: { visibility: 'none', 'line-join': 'round' } };
@@ -115,19 +126,22 @@ async function start() {
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   await new Promise(done => map.once('load', done));
+  // Contested land is striped in the colours of the states that claimed it.
+  const stripeOf = p => `stripe:${pairOf(p).join('')}`;
+  for (const f of curated.features) if (pairOf(f.properties) && !map.hasImage(stripeOf(f.properties))) map.addImage(stripeOf(f.properties), hatch(pairOf(f.properties)), { pixelRatio: 2 });
 
   // ---- Frames ----
   const shapes = new Map();
   /** The stacked outlines of one record, faint to full, plus a border line once borders are firm. */
   function shapesOf(f, key, line) {
     if (!shapes.has(key)) {
-      const fill = colourOf(f.properties);
+      const paint = pairOf(f.properties) ? { stripe: stripeOf(f.properties) } : { fill: colourOf(f.properties) };
       let a = 0;
       shapes.set(key, (bands[key] ?? []).flatMap(([step, polys]) => {
         const coordinates = polys.map(rings => rings.map(unpack));
         const p = a;
         a = 1 - (1 - a) * (1 - step);
-        const out = [{ type: 'Feature', properties: { key, fill, a, p }, geometry: { type: 'MultiPolygon', coordinates } }];
+        const out = [{ type: 'Feature', properties: { key, ...paint, a, p }, geometry: { type: 'MultiPolygon', coordinates } }];
         if (line) out.push({ type: 'Feature', properties: { key, line }, geometry: { type: 'MultiLineString', coordinates: coordinates.flat() } });
         return out;
       }));
@@ -176,7 +190,7 @@ async function start() {
     await pending[back];
     await ready(back);
     if (mine !== job) return;
-    for (const l of [back, `${back}-line`]) map.moveLayer(l, 'sea');
+    for (const l of [back, `${back}-stripe`, `${back}-line`]) map.moveLayer(l, 'sea');
     const old = front, stay = [...keys.keys()].filter(k => live.has(k)), come = [...keys.keys()].filter(k => !live.has(k));
     const now = new Set(come.map(k => keys.get(k))), gone = [...live.keys()].filter(k => !keys.has(k));
     const swap = gone.filter(k => now.has(live.get(k))), leave = gone.filter(k => !now.has(live.get(k)));
@@ -222,7 +236,12 @@ async function start() {
   // ---- Details panel and the timeline of one place ----
   let place = null;    // { lngLat, title, rows }
   const pin = new maplibregl.Marker({ color: '#2f5d73', scale: .8 });
-  const colourFor = r => r ? colourOf(r.properties) : 'transparent';
+  const colourFor = r => {
+    const c = r && pairOf(r.properties);
+    return c ? `repeating-linear-gradient(135deg,${c[0]} 0 3px,${c[1]} 3px 6px)` : r ? colourOf(r.properties) : 'transparent';
+  };
+  const called = k => { const n = nameOf.get(k); return /Empire|Kingdom|Dynasty|Raj|Company|Republic/.test(n) ? `the ${n}` : n; };
+  const both = p => p.claimants.map(called).join(' and ');
 
   function placeName({ lng, lat }) {
     let best = null;
@@ -248,6 +267,7 @@ async function start() {
       const p = r.record?.properties, dot = el('span', { className: p ? 'dot' : 'dot none' });
       dot.style.background = colourFor(r.record);
       const who = el('span', { className: 'who' }, p?.name ?? 'No state recorded');
+      if (p?.control === 'contested') who.append(el('small', {}, `contested by ${both(p)}`));
       if (p?.control === 'subordinate') who.append(el('small', {}, `under the ${names.get(p.overlord)}`));
       if (r.near) who.append(el('small', {}, 'near the edge of its territory'));
       const b = el('button', { type: 'button' }, dot, who, el('span', { className: 'years' }, formatSpan(r.from, r.to)));
@@ -260,7 +280,7 @@ async function start() {
     // Keep the chosen place in view if the panel would cover it.
     const q = map.project(lngLat), r = $('panel').getBoundingClientRect(), move = { duration: still.matches ? 0 : 300 };
     if (q.x > r.left - 20 && q.x < r.right && q.y > r.top - 10 && q.y < r.bottom) {
-      if (innerWidth <= 640) map.panBy([0, q.y - (document.querySelector('header').getBoundingClientRect().bottom + r.top) / 2 - 20], move);
+      if (innerWidth <= 640) map.panBy([0, q.y - r.top / 2 - 20], move);
       else map.panBy([q.x - r.left + 60, 0], move);
     }
   }
@@ -273,8 +293,9 @@ async function start() {
     $('who').textContent = p?.name ?? 'No state recorded';
     const out = [];
     if (p) {
-      out.push(el('p', { className: 'dates' }, formatSpan(p.spanFrom ?? p.from, p.spanTo ?? p.to)));
+      out.push(el('p', { className: 'dates' }, formatSpan(...life.get(p.polity))));
       if (p.control === 'subordinate') out.push(el('p', {}, `Had its own ruler, under the ${nameOf.get(p.overlord)}.`));
+      if (p.control === 'contested') out.push(el('p', {}, `Contested by ${both(p)}.`));
       if (row.near) out.push(el('p', {}, 'This place is just outside the recorded border, so control here is uncertain.'));
       if (p.summary) out.push(el('p', {}, p.summary));
       if (p.dateNote) out.push(el('p', {}, p.dateNote));
@@ -283,7 +304,7 @@ async function start() {
       const src = el('p', { className: 'sources' }, 'Sources: '), links = p.sources ?? [...(p.wikipedia ? [`https://en.wikipedia.org/wiki/${encodeURIComponent(p.wikipedia.replaceAll(' ', '_'))}`] : []), 'Outline: Cliopatria (CC BY 4.0)'];
       links.forEach((s, i) => {
         if (i) src.append('; ');
-        src.append(/^https:/.test(s) ? el('a', { href: s, target: '_blank', rel: 'noopener' }, 'Wikipedia') : s);
+        src.append(/^https:/.test(s) ? el('a', { href: s, target: '_blank', rel: 'noopener' }, /wikisource/.test(s) ? 'Encyclopædia Britannica, 1911' : `Wikipedia: ${decodeURIComponent(s.split('/').at(-1)).replaceAll('_', ' ')}`) : s);
       });
       out.push(src);
     } else out.push(el('p', {}, 'People lived here and were governed locally, but the data names no state.'));
@@ -311,7 +332,7 @@ async function start() {
   $('next').addEventListener('click', () => go(index + 1));
   $('play').addEventListener('click', () => setPlaying(!playing));
   addEventListener('keydown', e => {
-    if ($('about').open || e.ctrlKey || e.metaKey || e.altKey || e.target.matches?.('select')) return;
+    if (document.querySelector('dialog[open]') || e.ctrlKey || e.metaKey || e.altKey || e.target.matches?.('select')) return;
     const act = { ArrowLeft: () => go(index - 1), ArrowRight: () => go(index + 1), Home: () => go(0), End: () => go(frames.length - 1) }[e.key]
       ?? (e.key === 'Escape' && place ? closePanel : null)
       ?? (e.key === ' ' && !e.target.matches('button, a, input[type=checkbox]') ? () => setPlaying(!playing) : null);

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { recordsForYear, formatYear, formatSpan, edgeFor, unpack, tint, timelineAt, nearestFrame } from '../src/frames.js';
+import { recordsForYear, formatYear, formatSpan, edgeFor, unpack, tint, timelineAt, nearestFrame, lifetimes } from '../src/frames.js';
 
 const load = p => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
 const { frames, key_moments } = load('data/frames.json');
@@ -39,13 +39,15 @@ test('years are inclusive; umbrella and relation rows are left out', () => {
   assert.deepEqual(names(recordsForYear(b, [], 26)), ['b']);
 });
 
-test('a curated record replaces the base record only in its own years; shapeless ones are ignored', () => {
+test('a curated record replaces the base record only in its own years; shapeless ones are ignored unless they remove a row', () => {
   const b = [rec('a', 1, 100)], c = [rec('a', 50, 60, { curated: true })];
   assert.equal(recordsForYear(b, c, 40)[0].properties.curated, undefined);
   const hit = recordsForYear(b, c, 55);
   assert.equal(hit.length, 1);
   assert.equal(hit[0].properties.curated, true);
   assert.equal(recordsForYear(b, [{ ...c[0], geometry: null }], 55)[0].properties.curated, undefined);
+  const gone = [{ geometry: null, properties: { polity: 'a', from: 50, to: 60, removed: true } }];
+  assert.deepEqual([49, 50, 60, 61].map(y => recordsForYear(b, gone, y).length), [1, 0, 0, 1]);
 });
 
 test('small states come last, so they draw on top', () => {
@@ -65,7 +67,8 @@ test('dates', () => {
 
 test('every state drawn on any frame has a colour and a soft-edge shape', () => {
   for (const f of frames) for (const { properties: p } of recordsForYear(base, curated, f.data_year)) {
-    assert.ok((p.control === 'subordinate' ? p.overlord : p.polity) in colours, p.id);
+    const uses = p.control === 'subordinate' ? [p.overlord] : p.control === 'contested' ? p.claimants : [p.colour ?? p.polity];
+    for (const k of uses) assert.ok(k in colours, `${p.id} ${k}`);
     assert.ok(bands[`${p.id}|${edgeFor(p, f.data_year)}`]?.length, `${p.id} ${f.year}`);
   }
 });
@@ -133,7 +136,8 @@ test('timeline agrees with the map at real places', () => {
 });
 
 test('princely states: under the Company, then the Raj; sourced; present on the last frame', () => {
-  const ps = curated.filter(f => f.properties.control === 'subordinate');
+  const ps = curated.filter(f => f.properties.id.startsWith('ps-'));
+  assert.ok(ps.length > 100);
   for (const { properties: p } of ps) {
     assert.ok(p.from <= p.to && p.to <= 1947, p.id);
     assert.equal(p.overlord, p.from >= 1859 ? 'british-raj' : 'british-east-india-company', p.id);
@@ -143,6 +147,55 @@ test('princely states: under the Company, then the Raj; sourced; present on the 
   const last = recordsForYear(base, curated, 1946).map(f => f.properties.name);
   for (const n of ['Hyderabad', 'Mysore', 'Jammu and Kashmir', 'Jodhpur', 'Baroda', 'Travancore', 'Sikkim']) assert.ok(last.includes(n), n);
   for (const n of ['Awadh', 'Nagpur', 'Satara', 'Coorg']) assert.ok(!last.includes(n), n);
+});
+
+test('timeline and lifetimes follow a removed row', () => {
+  const b = [square('a', 1, 100, [0, 0, 10, 10], { spanFrom: 1, spanTo: 100 })], gone = [{ geometry: null, properties: { polity: 'a', from: 61, to: 100, removed: true } }];
+  assert.deepEqual(brief(timelineAt(b, gone, [5, 5])).slice(1), [['a', 1, 60, false], [null, 61, 1947, false]]);
+  assert.deepEqual(lifetimes(b, gone).get('a'), [1, 60]);
+  assert.deepEqual(lifetimes(b, []).get('a'), [1, 100]);
+});
+
+test('curated records follow the schema and never overlap themselves', () => {
+  const { required, properties: spec } = load('data/curated/schema.json').properties.properties, spans = Map.groupBy(curated, f => f.properties.polity);
+  for (const { geometry, properties: p } of curated) {
+    for (const k of p.removed ? required.filter(k => k !== 'control') : required) assert.ok(k in p, `${p.id} lacks ${k}`);
+    for (const [k, v] of Object.entries(p)) { assert.ok(k in spec, `${p.id}: ${k} is not in the schema`); if (spec[k].enum) assert.ok(spec[k].enum.includes(v), `${p.id}: ${k}`); }
+    assert.ok(p.from <= p.to && p.sources.length && (geometry || p.removed), p.id);
+    assert.ok(!p.summary || p.summary.length <= 240, p.id);
+    if (p.control === 'subordinate') assert.ok(p.overlord, p.id);
+    if (p.control === 'contested') assert.equal(p.claimants?.length, 2, p.id);
+  }
+  // A princely state's last Company year and first Raj year are separate records; nothing else may share a year.
+  for (const [k, l] of spans) l.map(f => f.properties).sort((a, b) => a.from - b.from).forEach((p, i, a) => assert.ok(!i || p.from > a[i - 1].to, `${k} ${p.from}`));
+});
+
+test('corrected errors stay corrected', () => {
+  const on = y => recordsForYear(base, curated, y), at = (lon, lat, y) => timelineAt(base, curated, [lon, lat]).find(e => e.from <= y && y <= e.to).record?.properties;
+  const has = (y, k) => on(y).some(f => f.properties.polity === k);
+  assert.ok(!has(-325, 'ptolemaic-kingdom') && has(-325, 'macedonian-empire'));
+  assert.equal(at(65.7, 31.6, -250).polity, 'maurya-empire');
+  assert.ok(!has(-100, 'satavahana-dynasty') && has(-50, 'satavahana-dynasty'));
+  assert.ok(!has(1325, 'khalji-dynasty') && has(1325, 'tughlaq-dynasty'));
+  assert.ok(has(1600, 'vijayanagara-empire') && has(1675, 'maratha-empire') && has(1100, 'soomra-dynasty'));
+  assert.equal(at(80.64, 7.29, 1700).polity, 'kingdom-of-kandy');
+  assert.equal(at(80.64, 7.29, 1900).polity, 'british-ceylon');
+  assert.equal(at(96.1, 16.9, 1940).polity, 'british-burma');
+  assert.equal(at(77.5, 27.2, 1825).polity, 'bharatpur');
+  assert.equal(at(62.2, 34.3, 1850).polity, 'herat-state');
+  assert.equal(at(79.3, 35.2, 1900).control, 'contested');
+  assert.equal(at(94.5, 28.2, 1900), undefined);
+  assert.equal(at(94.5, 28.2, 1930).polity, 'british-raj');
+  assert.equal(at(91.87, 27.59, 1930).polity, 'tawang');
+});
+
+test('the 13 priority states are on the map, each with a source', () => {
+  const want = { 'ahom-kingdom': 1700, 'gujarat-sultanate': 1500, 'malwa-sultanate': 1500, 'gajapati-empire': 1475, mewar: 1450, jodhpur: 1500, jaipur: 1550, 'eastern-chalukyas': 900,
+    'western-gangas': 500, 'hindu-shahis': 975, travancore: 1750, 'kingdom-of-kandy': 1700, sikkim: 1700 };
+  for (const [k, y] of Object.entries(want)) {
+    const f = recordsForYear(base, curated, y).find(f => f.properties.polity === k);
+    assert.ok(f?.properties.sources.some(s => /^https:/.test(s)), k);
+  }
 });
 
 test('nearest frame to a stretch of years: one inside it if there is one', () => {

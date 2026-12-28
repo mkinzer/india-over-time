@@ -1,104 +1,104 @@
 year,named_polities,pct_land_assigned,largest
--600,17,14.8,Median Kingdom 13%; Janapada of Anga 0%; Janapada of Malla 0%; Janapada of Aśmaka 0%; Janapada of Matsya 0%; Janapada of Avanti 0%
--575,17,14.8,Median Kingdom 13%; Janapada of Anga 0%; Janapada of Malla 0%; Janapada of Aśmaka 0%; Janapada of Matsya 0%; Janapada of Avanti 0%
--550,17,15.9,Achaemenid Empire 14%; Janapada of Anga 0%; Janapada of Malla 0%; Janapada of Aśmaka 0%; Janapada of Matsya 0%; Janapada of Avanti 0%
--525,17,15.9,Achaemenid Empire 14%; Janapada of Anga 0%; Janapada of Malla 0%; Janapada of Aśmaka 0%; Janapada of Matsya 0%; Janapada of Avanti 0%
--500,14,24.6,Achaemenid Empire 23%; Magadha - Haryanka Dynasty 1%; Janapada of Malla 0%; Janapada of Aśmaka 0%; Janapada of Matsya 0%; Janapada of Avanti 0%
--475,14,25.7,Achaemenid Empire 23%; Magadha - Haryanka Dynasty 2%; Janapada of Malla 0%; Janapada of Aśmaka 0%; Janapada of Matsya 0%; Janapada of Avanti 0%
--450,8,29.9,Achaemenid Empire 23%; Magadha - Haryanka Dynasty 7%; Janapada of Aśmaka 0%; Janapada of Matsya 0%; Janapada of Avanti 0%; Janapada of Surasena 0%
--425,8,29.9,Achaemenid Empire 23%; Magadha - Haryanka Dynasty 7%; Janapada of Aśmaka 0%; Janapada of Matsya 0%; Janapada of Avanti 0%; Janapada of Surasena 0%
--400,3,30.1,Magadha - Shaishunaga Dynasty 16%; Achaemenid Empire 14%; Janapada of Aśmaka 0%
--375,3,30.1,Magadha - Shaishunaga Dynasty 16%; Achaemenid Empire 14%; Janapada of Aśmaka 0%
+-600,17,24.1,Median Kingdom 13%; Janapada of Avanti 2%; Janapada of Aśmaka 1%; Janapada of Kosala 1%; Janapada of Pañcāla 1%; Janapada of Gandhāra 1%
+-575,17,24.1,Median Kingdom 13%; Janapada of Avanti 2%; Janapada of Aśmaka 1%; Janapada of Kosala 1%; Janapada of Pañcāla 1%; Janapada of Gandhāra 1%
+-550,17,25.2,Achaemenid Empire 14%; Janapada of Avanti 2%; Janapada of Aśmaka 1%; Janapada of Kosala 1%; Janapada of Pañcāla 1%; Janapada of Gandhāra 1%
+-525,17,25.2,Achaemenid Empire 14%; Janapada of Avanti 2%; Janapada of Aśmaka 1%; Janapada of Kosala 1%; Janapada of Pañcāla 1%; Janapada of Gandhāra 1%
+-500,14,31.9,Achaemenid Empire 23%; Janapada of Avanti 2%; Janapada of Aśmaka 1%; Janapada of Kosala 1%; Janapada of Pañcāla 1%; Janapada of Kuru 1%
+-475,13,32.8,Achaemenid Empire 23%; Janapada of Avanti 2%; Magadha - Haryanka Dynasty 2%; Janapada of Aśmaka 1%; Janapada of Kosala 1%; Janapada of Pañcāla 1%
+-450,8,34.5,Achaemenid Empire 23%; Magadha - Haryanka Dynasty 7%; Janapada of Avanti 2%; Janapada of Aśmaka 1%; Janapada of Pañcāla 1%; Janapada of Kuru 1%
+-425,8,34.5,Achaemenid Empire 23%; Magadha - Haryanka Dynasty 7%; Janapada of Avanti 2%; Janapada of Aśmaka 1%; Janapada of Pañcāla 1%; Janapada of Kuru 1%
+-400,3,31.0,Magadha - Shaishunaga Dynasty 16%; Achaemenid Empire 14%; Janapada of Aśmaka 1%
+-375,3,31.0,Magadha - Shaishunaga Dynasty 16%; Achaemenid Empire 14%; Janapada of Aśmaka 1%
 -350,2,29.9,Magadha - Shaishunaga Dynasty 16%; Achaemenid Empire 14%
--325,2,56.8,Nanda Empire 30%; Ptolemaic Kingdom 27%
+-325,2,56.8,Nanda Empire 30%; Macedonian Empire 27%
 -300,3,66.3,Maurya Empire 51%; Seleucid Empire 13%; Kalinga 2%
--275,7,86.8,Maurya Empire 75%; Seleucid Empire 7%; Kalinga 2%; Anurādhapura 1%; Early Pandyas 1%; Early Cholas 1%
--250,6,86.8,Maurya Empire 77%; Seleucid Empire 7%; Anurādhapura 1%; Early Pandyas 1%; Early Cholas 1%; Early Cheras 0%
--225,9,44.2,Maurya Empire 22%; Satavahana Dynasty 11%; Greco-Bactrian Kingdom 4%; Seleucid Empire 3%; Kalinga 2%; Anurādhapura 1%
--200,9,44.2,Maurya Empire 22%; Satavahana Dynasty 11%; Greco-Bactrian Kingdom 4%; Seleucid Empire 3%; Kalinga 2%; Anurādhapura 1%
--175,9,44.2,Maurya Empire 22%; Satavahana Dynasty 11%; Greco-Bactrian Kingdom 4%; Seleucid Empire 3%; Mahameghavahana Dynasty 2%; Anurādhapura 1%
--150,8,58.5,Shunga Empire 22%; Greco-Bactrian Kingdom 17%; Satavahana Dynasty 12%; Parthian Empire 4%; Anurādhapura 1%; Early Pandyas 1%
--125,10,60.4,Shunga Empire 22%; Indo-Greeks 16%; Satavahana Dynasty 13%; Indo-Scythians 6%; Yuezhi 2%; Anurādhapura 1%
--100,10,63.3,Shunga Empire 22%; Satavahana Dynasty 13%; Indo-Greeks 12%; Indo-Scythians 10%; Yuezhi 4%; Anurādhapura 1%
--75,9,76.8,Indo-Scythians 27%; Shunga Empire 23%; Satavahana Dynasty 13%; Parthian Empire 7%; Yuezhi 4%; Anurādhapura 1%
+-275,7,88.0,Maurya Empire 76%; Seleucid Empire 7%; Kalinga 2%; Anurādhapura 1%; Early Pandyas 1%; Early Cholas 1%
+-250,6,88.0,Maurya Empire 78%; Seleucid Empire 7%; Anurādhapura 1%; Early Pandyas 1%; Early Cholas 1%; Early Cheras 0%
+-225,8,33.6,Maurya Empire 22%; Greco-Bactrian Kingdom 4%; Seleucid Empire 3%; Kalinga 2%; Anurādhapura 1%; Early Pandyas 1%
+-200,8,33.6,Maurya Empire 22%; Greco-Bactrian Kingdom 4%; Seleucid Empire 3%; Kalinga 2%; Anurādhapura 1%; Early Pandyas 1%
+-175,8,33.6,Maurya Empire 22%; Greco-Bactrian Kingdom 4%; Seleucid Empire 3%; Mahameghavahana Dynasty 2%; Anurādhapura 1%; Early Pandyas 1%
+-150,7,46.4,Shunga Empire 22%; Greco-Bactrian Kingdom 17%; Parthian Empire 4%; Anurādhapura 1%; Early Pandyas 1%; Early Cholas 1%
+-125,9,47.6,Shunga Empire 22%; Indo-Greeks 16%; Indo-Scythians 6%; Yuezhi 2%; Anurādhapura 1%; Early Pandyas 1%
+-100,9,50.4,Shunga Empire 22%; Indo-Greeks 12%; Indo-Scythians 10%; Yuezhi 4%; Anurādhapura 1%; Early Pandyas 1%
+-75,8,63.9,Indo-Scythians 27%; Shunga Empire 23%; Parthian Empire 7%; Yuezhi 4%; Anurādhapura 1%; Early Pandyas 1%
 -50,10,76.6,Indo-Scythians 25%; Kanva Dynasty 23%; Satavahana Dynasty 13%; Parthian Empire 7%; Yuezhi 4%; Indo-Greeks 1%
 -25,9,59.5,Indo-Scythians 26%; Satavahana Dynasty 18%; Parthian Empire 7%; Yuezhi 4%; Indo-Greeks 1%; Anurādhapura 1%
 1,10,59.5,Satavahana Dynasty 18%; Indo-Scythians 16%; Indo-Parthians 10%; Parthian Empire 7%; Yuezhi 4%; Indo-Greeks 1%
 25,9,59.5,Indo-Scythians 18%; Satavahana Dynasty 18%; Indo-Parthians 10%; Parthian Empire 7%; Yuezhi 4%; Anurādhapura 1%
 50,10,59.5,Satavahana Dynasty 18%; Indo-Scythians 11%; Indo-Parthians 10%; Parthian Empire 7%; Western Satraps 6%; Kushan Empire 4%
 75,10,59.5,Satavahana Dynasty 18%; Indo-Parthians 10%; Indo-Scythians 9%; Parthian Empire 7%; Kushan Empire 7%; Western Satraps 6%
-100,9,64.4,Kushan Empire 28%; Satavahana Dynasty 18%; Parthian Empire 7%; Western Satraps 6%; Indo-Scythians 2%; Anurādhapura 1%
-125,9,64.4,Kushan Empire 28%; Satavahana Dynasty 18%; Parthian Empire 7%; Western Satraps 6%; Indo-Scythians 2%; Anurādhapura 1%
-150,9,70.3,Kushan Empire 34%; Western Satraps 12%; Satavahana Dynasty 12%; Parthian Empire 7%; Indo-Scythians 2%; Anurādhapura 1%
-175,9,69.0,Kushan Empire 32%; Satavahana Dynasty 12%; Western Satraps 12%; Parthian Empire 7%; Indo-Scythians 2%; Anurādhapura 1%
-200,9,69.0,Kushan Empire 32%; Satavahana Dynasty 15%; Western Satraps 9%; Parthian Empire 7%; Indo-Scythians 2%; Anurādhapura 1%
-225,8,57.1,Kushan Empire 32%; Western Satraps 12%; Parthian Empire 7%; Indo-Scythians 2%; Anurādhapura 1%; Early Pandyas 1%
-250,9,56.9,Eastern Kushans 24%; Western Satraps 12%; Western Kushans 8%; Sasanian Empire 7%; Indo-Scythians 2%; Anurādhapura 1%
-275,10,55.6,Western Satraps 17%; Vakataka Kingdom 11%; Indo-Sasanian Empire 9%; Sasanian Empire 7%; Eastern Kushans 6%; Indo-Scythians 2%
+100,9,64.4,Kushan Empire 28%; Satavahana Dynasty 18%; Parthian Empire 7%; Western Satraps 6%; Indo-Parthians 2%; Anurādhapura 1%
+125,9,64.4,Kushan Empire 28%; Satavahana Dynasty 18%; Parthian Empire 7%; Western Satraps 6%; Indo-Parthians 2%; Anurādhapura 1%
+150,9,70.3,Kushan Empire 34%; Western Satraps 12%; Satavahana Dynasty 12%; Parthian Empire 7%; Indo-Parthians 2%; Anurādhapura 1%
+175,9,69.0,Kushan Empire 32%; Satavahana Dynasty 12%; Western Satraps 12%; Parthian Empire 7%; Indo-Parthians 2%; Anurādhapura 1%
+200,9,69.0,Kushan Empire 32%; Satavahana Dynasty 15%; Western Satraps 9%; Parthian Empire 7%; Indo-Parthians 2%; Anurādhapura 1%
+225,8,57.1,Kushan Empire 32%; Western Satraps 12%; Parthian Empire 7%; Sasanian Empire 2%; Anurādhapura 1%; Early Pandyas 1%
+250,8,56.9,Eastern Kushans 24%; Western Satraps 12%; Sasanian Empire 10%; Western Kushans 8%; Anurādhapura 1%; Early Pandyas 1%
+275,9,55.6,Western Satraps 17%; Vakataka Kingdom 11%; Sasanian Empire 10%; Indo-Sasanian Empire 9%; Eastern Kushans 6%; Anurādhapura 1%
 300,10,56.6,Western Satraps 17%; Vakataka Kingdom 11%; Sasanian Empire 10%; Indo-Sasanian Empire 9%; Eastern Kushans 6%; Anurādhapura 1%
 325,9,66.0,Western Satraps 15%; Vakataka Kingdom 11%; Sasanian Empire 10%; Indo-Sasanian Empire 9%; Eastern Kushans 6%; Late Pallava Empire 6%
-350,8,83.6,Gupta Empire 32%; Vakataka Kingdom 11%; Sasanian Empire 10%; Western Satraps 10%; Indo-Sasanian Empire 9%; Late Pallava Empire 6%
-375,11,86.0,Gupta Empire 34%; Sasanian Empire 17%; Western Satraps 10%; Vakataka Kingdom 7%; Yaudheya Republic 4%; Kadamba Empire 4%
-400,10,86.5,Gupta Empire 39%; Sasanian Empire 12%; Western Satraps 10%; Vakataka Kingdom 7%; Kidarites 7%; Kadamba Empire 4%
-425,9,86.5,Gupta Empire 49%; Sasanian Empire 12%; Vakataka Kingdom 7%; Kidarites 7%; Kadamba Empire 4%; Kalabhra Dynasty 3%
-450,9,86.5,Gupta Empire 49%; Sasanian Empire 12%; Vakataka Kingdom 7%; Kidarites 7%; Kadamba Empire 4%; Kalabhra Dynasty 3%
-475,9,88.2,Gupta Empire 43%; Vakataka Kingdom 13%; Sasanian Empire 12%; Hephthalites 8%; Kadamba Empire 4%; Kalabhra Dynasty 3%
-500,10,85.1,Hephthalites 37%; Gupta Empire 20%; Vakataka Kingdom 13%; Kadamba Empire 4%; Maitraka Dynasty 3%; Kalabhra Dynasty 3%
-525,10,85.1,Hephthalites 27%; Gupta Empire 20%; Vakataka Kingdom 13%; Sasanian Empire 11%; Kadamba Empire 4%; Maitraka Dynasty 3%
-550,10,64.1,Gupta Empire 20%; Vakataka Kingdom 15%; Sasanian Empire 11%; Hephthalites 8%; Maitraka Dynasty 3%; Kalabhra Dynasty 3%
-575,10,41.3,Sasanian Empire 11%; Maukhari Dynasty 11%; Chalukya Dynasty 4%; Maitraka Dynasty 3%; Turk Shahis 3%; Kalabhra Dynasty 3%
-600,12,41.3,Sasanian Empire 11%; Maukhari Dynasty 11%; Chalukya Dynasty 4%; Maitraka Dynasty 3%; Turk Shahis 3%; Kamarupa Kingdom 3%
-625,12,59.3,Harsha's Empire 21%; Sasanian Empire 11%; Chalukya Dynasty 10%; Maitraka Dynasty 3%; Turk Shahis 3%; Kamarupa Kingdom 3%
-650,13,53.8,Chalukya Dynasty 18%; Rashidun Caliphate 11%; Turk Shahis 5%; Harsha's Empire 3%; Maitraka Dynasty 3%; Kamarupa Kingdom 3%
-675,12,52.7,Chalukya Dynasty 16%; Umayyad Caliphate 11%; Maitraka Dynasty 6%; Turk Shahis 5%; Karkota Dynasty 2%; Kamarupa Kingdom 2%
-700,12,52.7,Chalukya Dynasty 16%; Umayyad Caliphate 10%; Turk Shahis 7%; Maitraka Dynasty 6%; Karkota Dynasty 2%; Kamarupa Kingdom 2%
-725,12,55.8,Chalukya Dynasty 16%; Umayyad Caliphate 15%; Turk Shahis 6%; Maitraka Dynasty 6%; Tibetan Empire 3%; Karkota Dynasty 2%
-750,13,72.1,Chalukya Dynasty 16%; Abbasid Caliphate 14%; Kannauj-Varman Dynasty 11%; Gurjara-Pratihara Dynasty 11%; Turk Shahis 6%; Pala Empire 3%
-775,12,65.8,Rashtrakuta Dynasty 18%; Abbasid Caliphate 14%; Gurjara-Pratihara Dynasty 13%; Turk Shahis 6%; Tibetan Empire 3%; Pala Empire 3%
-800,12,72.4,Rashtrakuta Dynasty 18%; Abbasid Caliphate 14%; Gurjara-Pratihara Dynasty 12%; Pala Empire 9%; Turk Shahis 6%; Tibetan Empire 3%
-825,11,83.7,Pala Empire 27%; Rashtrakuta Dynasty 21%; Abbasid Caliphate 14%; Turk Shahis 6%; Gurjara-Pratihara Dynasty 5%; Tibetan Empire 3%
-850,12,66.5,Rashtrakuta Dynasty 17%; Abbasid Caliphate 14%; Gurjara-Pratihara Dynasty 11%; Pala Empire 9%; Turk Shahis 6%; Karkota Dynasty 2%
-875,12,69.4,Saffarid Dynasty 22%; Rashtrakuta Dynasty 15%; Gurjara-Pratihara Dynasty 13%; Pala Empire 7%; Sind-Habbari Dynasty 5%; Kashmir 3%
-900,12,71.2,Samanid Empire 22%; Rashtrakuta Dynasty 15%; Gurjara-Pratihara Dynasty 13%; Pala Empire 6%; Sind-Habbari Dynasty 5%; Kashmir 3%
-925,11,70.9,Samanid Empire 22%; Rashtrakuta Dynasty 20%; Gurjara-Pratihara Dynasty 8%; Pala Empire 6%; Sind-Habbari Dynasty 5%; Kashmir 3%
-950,12,65.3,Samanid Empire 22%; Rashtrakuta Dynasty 15%; Gurjara-Pratihara Dynasty 6%; Sind-Habbari Dynasty 5%; Chaulukya Dynasty 4%; Pala Empire 4%
-975,15,63.5,Rashtrakuta Dynasty 15%; Samanid Empire 14%; Ghaznavid Empire 6%; Kamarupa Kingdom 5%; Sind-Habbari Dynasty 5%; Chaulukya Dynasty 4%
-1000,17,75.5,Ghaznavid Empire 20%; Western Chalukya Empire 15%; Pala Empire 5%; Chauhan Dynasty 5%; Kamarupa Kingdom 5%; Sind-Habbari Dynasty 5%
-1025,16,79.8,Ghaznavid Empire 23%; Western Chalukya Empire 12%; Chola Empire 10%; Pala Empire 5%; Chauhan Dynasty 5%; Kamarupa Kingdom 5%
-1050,16,80.7,Ghaznavid Empire 20%; Western Chalukya Empire 12%; Chola Empire 10%; Pala Empire 5%; Chauhan Dynasty 5%; Kamarupa Kingdom 5%
-1075,18,84.0,Ghaznavid Empire 21%; Western Chalukya Empire 12%; Chola Empire 8%; Great Seljuk Empire 5%; Sena Dynasty 5%; Sind-Habbari Dynasty 5%
-1100,18,87.5,Ghaznavid Empire 21%; Western Chalukya Empire 12%; Chola Empire 8%; Great Seljuk Empire 5%; Sena Dynasty 5%; Sind-Habbari Dynasty 5%
-1125,19,88.3,Ghaznavid Empire 21%; Western Chalukya Empire 12%; Chola Empire 6%; Great Seljuk Empire 5%; Sena Dynasty 5%; Sind-Habbari Dynasty 4%
-1150,19,83.4,Ghaznavid Empire 21%; Western Chalukya Empire 12%; Great Seljuk Empire 5%; Chola Empire 5%; Sena Dynasty 5%; Sind-Habbari Dynasty 4%
-1175,20,81.4,Ghaznavid Empire 20%; Western Chalukya Empire 12%; Chola Empire 5%; Sena Dynasty 5%; Sind-Habbari Dynasty 4%; Chaulukya Dynasty 4%
-1200,19,80.9,Ghurid Dynasty 25%; Yadava Dynasty 9%; Kakatiya Dynasty 5%; Sena Dynasty 5%; Sind-Habbari Dynasty 4%; Chaulukya Dynasty 4%
-1225,18,73.6,Khwarezmid Empire 21%; Mamluk Dynasty 9%; Yadava Dynasty 9%; Kakatiya Dynasty 5%; Sena Dynasty 5%; Chaulukya Dynasty 4%
-1250,14,79.3,Mamluk Dynasty 26%; Mongol Empire 25%; Yadava Dynasty 9%; Kakatiya Dynasty 5%; Pandya Empire 4%; Eastern Ganga Kingdom 3%
-1275,11,82.1,Mongol Empire 28%; Mamluk Dynasty 27%; Yadava Dynasty 10%; Kakatiya Dynasty 6%; Pandya Empire 4%; Eastern Ganga Kingdom 4%
-1300,14,72.3,Ilkhanate 19%; Khalji Dynasty 17%; Yadava Dynasty 10%; Kakatiya Dynasty 6%; Chagatai Khanate 5%; Pandya Empire 4%
-1325,14,87.6,Khalji Dynasty 33%; Ilkhanate 19%; Yadava Dynasty 10%; Kakatiya Dynasty 6%; Chagatai Khanate 5%; Pandya Empire 4%
-1350,14,66.4,Tughlaq Dynasty 37%; Kartids 6%; Chagatai Khanate 5%; Vijayanagara Empire 4%; Eastern Ganga Kingdom 4%; Kashmiri Sultanate 3%
-1375,14,51.4,Bahmani Sultanate 9%; Tughlaq Dynasty 9%; Vijayanagara Empire 8%; Sultanate of Bengal 6%; Kartids 5%; Timurid Empire 4%
-1400,14,66.1,Timurid Empire 22%; Bahmani Sultanate 9%; Tughlaq Dynasty 9%; Vijayanagara Empire 8%; Sultanate of Bengal 5%; Eastern Ganga Kingdom 4%
-1425,14,59.3,Timurid Empire 22%; Bahmani Sultanate 9%; Vijayanagara Empire 8%; Sultanate of Bengal 5%; Eastern Ganga Kingdom 4%; Jaunpur Sultanate 3%
-1450,13,58.0,Timurid Empire 22%; Vijayanagara Empire 11%; Bahmani Sultanate 7%; Sultanate of Bengal 6%; Jaunpur Sultanate 3%; Kashmiri Sultanate 3%
-1475,15,58.5,Timurid Empire 17%; Vijayanagara Empire 10%; Bahmani Sultanate 8%; Sultanate of Bengal 6%; Lodi Dynasty 5%; Jaunpur Sultanate 3%
-1500,16,58.2,Timurid Empire 17%; Vijayanagara Empire 10%; Lodi Dynasty 9%; Sultanate of Bengal 6%; Kashmiri Sultanate 3%; Sind-Samma Dynasty 2%
-1525,19,45.9,Vijayanagara Empire 8%; Safavid Dynasty 7%; Sultanate of Bengal 7%; Lodi Dynasty 5%; Timurid Empire 4%; Bijapur Sultanate 3%
-1550,20,59.6,Sur Empire 25%; Safavid Dynasty 7%; Vijayanagara Empire 7%; Mughal Empire 6%; Bijapur Sultanate 3%; Kashmiri Sultanate 3%
-1575,20,64.2,Mughal Empire 35%; Safavid Dynasty 11%; Bijapur Sultanate 5%; Kashmiri Sultanate 3%; Golconda Sultanate 2%; Berar Sultanate 2%
-1600,19,81.6,Mughal Empire 55%; Safavid Dynasty 10%; Bijapur Sultanate 5%; Gorkha Kingdom 3%; Golconda Sultanate 2%; Ahmadnagar Sultanate 1%
-1625,18,82.9,Mughal Empire 56%; Safavid Dynasty 10%; Bijapur Sultanate 5%; Golconda Sultanate 3%; Gorkha Kingdom 3%; Ahmadnagar Sultanate 1%
-1650,19,85.3,Mughal Empire 55%; Safavid Dynasty 11%; Bijapur Sultanate 6%; Golconda Sultanate 4%; Gorkha Kingdom 3%; Ahmadnagar Sultanate 1%
-1675,17,88.8,Mughal Empire 65%; Safavid Dynasty 11%; Golconda Sultanate 4%; Gorkha Kingdom 3%; Kingdom of Mysore 2%; Nayaks of Madurai 1%
-1700,15,94.1,Mughal Empire 74%; Safavid Dynasty 11%; Gorkha Kingdom 3%; Kingdom of Mysore 2%; Nayaks of Madurai 1%; Dutch Ceylon 1%
-1725,19,93.2,Mughal Empire 62%; Hotaki Dynasty 11%; Nawabs of Bengal 7%; Gorkha Kingdom 3%; Maratha Empire 2%; Kingdom of Mysore 2%
-1750,22,58.2,Afsharid Iran 13%; Mughal Empire 11%; Maratha Empire 8%; Nawabs of Bengal 7%; Hyderabad State 5%; Gorkha Kingdom 3%
-1775,22,89.2,Durrani Empire 31%; Maratha Empire 25%; British East India Company 10%; Mughal Empire 6%; Hyderabad State 4%; Carnatic Sultanate 2%
-1800,16,91.5,Durrani Empire 31%; Maratha Empire 23%; British East India Company 19%; Mughal Empire 7%; Kingdom of Nepal 3%; Carnatic Sultanate 3%
-1825,15,97.4,British East India Company 60%; Durrani Empire 17%; Talpur Dynasty 11%; Sikh Empire 5%; Kingdom of Nepal 3%; Kingdom of Bhutan 1%
-1850,14,99.0,British East India Company 77%; Emirate of Afghanistan 13%; Kashmir and Jammu 3%; Kingdom of Nepal 3%; Talpur Dynasty 1%; Kingdom of Bhutan 1%
-1875,11,99.1,British Raj 77%; Emirate of Afghanistan 13%; Kashmir and Jammu 3%; Kingdom of Nepal 3%; Talpur Dynasty 1%; Kingdom of Bhutan 1%
-1900,9,99.2,British Raj 82%; Emirate of Afghanistan 13%; Kingdom of Nepal 3%; Kingdom of Bhutan 1%; Qing Dynasty 1%; Qajar Dynasty 0%
-1925,9,99.8,British Raj 83%; Emirate of Afghanistan 13%; Kingdom of Nepal 3%; Kingdom of Bhutan 1%; Pahlavi Dynasty 0%; Portuguese Republic 0%
-1947,10,99.8,British Raj 82%; Kingdom of Afghanistan 13%; Kingdom of Nepal 3%; Kingdom of Bhutan 1%; Pahlavi Dynasty 0%; Estado Novo 0%
+350,9,83.9,Gupta Empire 32%; Vakataka Kingdom 11%; Sasanian Empire 10%; Western Satraps 10%; Indo-Sasanian Empire 9%; Late Pallava Empire 6%
+375,12,86.6,Gupta Empire 34%; Sasanian Empire 17%; Western Satraps 10%; Vakataka Kingdom 7%; Yaudheya Republic 4%; Kadamba Empire 4%
+400,11,87.1,Gupta Empire 39%; Sasanian Empire 12%; Western Satraps 10%; Vakataka Kingdom 7%; Kidarites 7%; Kadamba Empire 4%
+425,10,87.1,Gupta Empire 49%; Sasanian Empire 12%; Vakataka Kingdom 7%; Kidarites 7%; Kadamba Empire 4%; Kalabhra Dynasty 3%
+450,10,87.1,Gupta Empire 49%; Sasanian Empire 12%; Vakataka Kingdom 7%; Kidarites 7%; Kadamba Empire 4%; Kalabhra Dynasty 3%
+475,10,88.8,Gupta Empire 43%; Vakataka Kingdom 13%; Sasanian Empire 12%; Hephthalites 8%; Kadamba Empire 4%; Kalabhra Dynasty 3%
+500,11,85.7,Hephthalites 37%; Gupta Empire 20%; Vakataka Kingdom 13%; Kadamba Empire 4%; Maitraka Dynasty 3%; Kalabhra Dynasty 3%
+525,11,85.7,Hephthalites 27%; Gupta Empire 20%; Vakataka Kingdom 13%; Sasanian Empire 11%; Kadamba Empire 4%; Maitraka Dynasty 3%
+550,11,65.0,Gupta Empire 20%; Vakataka Kingdom 15%; Sasanian Empire 11%; Hephthalites 8%; Maitraka Dynasty 3%; Kalabhra Dynasty 3%
+575,11,41.8,Sasanian Empire 11%; Maukhari Dynasty 11%; Chalukya Dynasty 4%; Maitraka Dynasty 3%; Turk Shahis 3%; Kalabhra Dynasty 3%
+600,12,39.4,Sasanian Empire 11%; Maukhari Dynasty 11%; Chalukya Dynasty 4%; Maitraka Dynasty 3%; Turk Shahis 3%; Kamarupa Kingdom 3%
+625,15,62.1,Harsha's Empire 21%; Sasanian Empire 11%; Chalukya Dynasty 10%; Maitraka Dynasty 3%; Turk Shahis 3%; Kamarupa Kingdom 3%
+650,15,54.0,Chalukya Dynasty 18%; Rashidun Caliphate 11%; Turk Shahis 5%; Harsha's Empire 3%; Maitraka Dynasty 3%; Kamarupa Kingdom 3%
+675,14,54.1,Chalukya Dynasty 16%; Umayyad Caliphate 11%; Maitraka Dynasty 6%; Turk Shahis 5%; Karkota Dynasty 2%; Kamarupa Kingdom 2%
+700,15,54.1,Chalukya Dynasty 16%; Umayyad Caliphate 10%; Maitraka Dynasty 6%; Turk Shahis 5%; Zunbils 2%; Karkota Dynasty 2%
+725,15,57.2,Chalukya Dynasty 16%; Umayyad Caliphate 15%; Maitraka Dynasty 6%; Turk Shahis 4%; Tibetan Empire 3%; Zunbils 2%
+750,16,73.5,Chalukya Dynasty 16%; Abbasid Caliphate 14%; Kannauj-Varman Dynasty 11%; Gurjara-Pratihara Dynasty 11%; Turk Shahis 4%; Pala Empire 3%
+775,15,66.1,Rashtrakuta Dynasty 18%; Abbasid Caliphate 14%; Gurjara-Pratihara Dynasty 13%; Turk Shahis 4%; Tibetan Empire 3%; Pala Empire 3%
+800,15,72.6,Rashtrakuta Dynasty 18%; Abbasid Caliphate 14%; Gurjara-Pratihara Dynasty 12%; Pala Empire 9%; Turk Shahis 4%; Tibetan Empire 3%
+825,14,81.8,Pala Empire 27%; Rashtrakuta Dynasty 21%; Abbasid Caliphate 14%; Gurjara-Pratihara Dynasty 5%; Tibetan Empire 3%; Karkota Dynasty 2%
+850,15,66.3,Rashtrakuta Dynasty 17%; Abbasid Caliphate 14%; Gurjara-Pratihara Dynasty 11%; Pala Empire 9%; Karkota Dynasty 2%; Zunbils 2%
+875,15,72.0,Saffarid Dynasty 22%; Rashtrakuta Dynasty 15%; Gurjara-Pratihara Dynasty 13%; Pala Empire 7%; Sind-Habbari Dynasty 5%; Kashmir 3%
+900,15,73.7,Samanid Empire 22%; Rashtrakuta Dynasty 15%; Gurjara-Pratihara Dynasty 13%; Pala Empire 6%; Sind-Habbari Dynasty 5%; Kashmir 3%
+925,14,73.5,Samanid Empire 22%; Rashtrakuta Dynasty 20%; Gurjara-Pratihara Dynasty 8%; Pala Empire 6%; Sind-Habbari Dynasty 5%; Kashmir 3%
+950,15,67.9,Samanid Empire 22%; Rashtrakuta Dynasty 15%; Gurjara-Pratihara Dynasty 6%; Sind-Habbari Dynasty 5%; Chaulukya Dynasty 4%; Pala Empire 4%
+975,18,67.6,Rashtrakuta Dynasty 15%; Samanid Empire 14%; Ghaznavid Empire 6%; Kamarupa Kingdom 5%; Sind-Habbari Dynasty 5%; Chaulukya Dynasty 4%
+1000,20,78.9,Ghaznavid Empire 20%; Western Chalukya Empire 15%; Pala Empire 5%; Chauhan Dynasty 5%; Kamarupa Kingdom 5%; Sind-Habbari Dynasty 5%
+1025,18,80.4,Ghaznavid Empire 23%; Western Chalukya Empire 12%; Chola Empire 10%; Pala Empire 5%; Chauhan Dynasty 5%; Kamarupa Kingdom 5%
+1050,17,81.0,Ghaznavid Empire 20%; Western Chalukya Empire 12%; Chola Empire 10%; Pala Empire 5%; Chauhan Dynasty 5%; Soomra Dynasty 5%
+1075,18,83.2,Ghaznavid Empire 21%; Western Chalukya Empire 12%; Chola Empire 8%; Great Seljuk Empire 5%; Sena Dynasty 5%; Soomra Dynasty 5%
+1100,18,86.7,Ghaznavid Empire 21%; Western Chalukya Empire 12%; Chola Empire 8%; Great Seljuk Empire 5%; Sena Dynasty 5%; Soomra Dynasty 5%
+1125,19,87.5,Ghaznavid Empire 21%; Western Chalukya Empire 12%; Chola Empire 6%; Great Seljuk Empire 5%; Sena Dynasty 5%; Soomra Dynasty 5%
+1150,19,82.7,Ghaznavid Empire 21%; Western Chalukya Empire 12%; Great Seljuk Empire 5%; Chola Empire 5%; Sena Dynasty 5%; Soomra Dynasty 5%
+1175,20,80.3,Ghaznavid Empire 20%; Western Chalukya Empire 12%; Chola Empire 5%; Sena Dynasty 5%; Soomra Dynasty 5%; Chaulukya Dynasty 4%
+1200,19,79.8,Ghurid Dynasty 25%; Yadava Dynasty 9%; Kakatiya Dynasty 5%; Sena Dynasty 5%; Soomra Dynasty 5%; Chaulukya Dynasty 4%
+1225,19,74.2,Khwarezmid Empire 21%; Mamluk Dynasty 9%; Yadava Dynasty 9%; Kakatiya Dynasty 5%; Sena Dynasty 5%; Chaulukya Dynasty 4%
+1250,16,78.4,Mamluk Dynasty 26%; Mongol Empire 25%; Yadava Dynasty 9%; Kakatiya Dynasty 5%; Pandya Empire 4%; Eastern Ganga Kingdom 3%
+1275,13,82.2,Mongol Empire 28%; Mamluk Dynasty 27%; Yadava Dynasty 10%; Kakatiya Dynasty 6%; Pandya Empire 4%; Eastern Ganga Kingdom 4%
+1300,16,74.0,Ilkhanate 19%; Khalji Dynasty 17%; Yadava Dynasty 10%; Kakatiya Dynasty 6%; Chagatai Khanate 5%; Pandya Empire 4%
+1325,14,87.8,Tughlaq Dynasty 49%; Ilkhanate 19%; Chagatai Khanate 5%; Pandya Empire 4%; Eastern Ganga Kingdom 4%; Kashmir 3%
+1350,16,66.5,Tughlaq Dynasty 37%; Kartids 6%; Chagatai Khanate 5%; Vijayanagara Empire 4%; Eastern Ganga Kingdom 4%; Kashmiri Sultanate 3%
+1375,16,52.3,Bahmani Sultanate 9%; Tughlaq Dynasty 9%; Vijayanagara Empire 8%; Sultanate of Bengal 6%; Kartids 5%; Timurid Empire 4%
+1400,17,69.3,Timurid Empire 22%; Bahmani Sultanate 9%; Tughlaq Dynasty 9%; Vijayanagara Empire 8%; Sultanate of Bengal 5%; Eastern Ganga Kingdom 4%
+1425,18,65.3,Timurid Empire 22%; Bahmani Sultanate 9%; Vijayanagara Empire 8%; Sultanate of Bengal 5%; Eastern Ganga Kingdom 4%; Malwa Sultanate 3%
+1450,20,69.3,Timurid Empire 22%; Vijayanagara Empire 11%; Bahmani Sultanate 7%; Sultanate of Bengal 6%; Gajapati Kingdom 4%; Jaunpur Sultanate 3%
+1475,23,72.8,Timurid Empire 17%; Vijayanagara Empire 10%; Bahmani Sultanate 8%; Sultanate of Bengal 6%; Gajapati Kingdom 6%; Lodi Dynasty 5%
+1500,25,72.8,Timurid Empire 17%; Vijayanagara Empire 10%; Lodi Dynasty 9%; Sultanate of Bengal 6%; Gajapati Kingdom 6%; Gujarat Sultanate 4%
+1525,29,60.6,Vijayanagara Empire 8%; Safavid Dynasty 7%; Sultanate of Bengal 7%; Lodi Dynasty 5%; Gajapati Kingdom 4%; Timurid Empire 4%
+1550,29,69.0,Sur Empire 25%; Safavid Dynasty 7%; Vijayanagara Empire 7%; Mughal Empire 6%; Gujarat Sultanate 4%; Bijapur Sultanate 3%
+1575,29,70.8,Mughal Empire 35%; Safavid Dynasty 11%; Bijapur Sultanate 5%; Vijayanagara Empire 3%; Kashmiri Sultanate 3%; Golconda Sultanate 2%
+1600,27,84.2,Mughal Empire 55%; Safavid Dynasty 10%; Bijapur Sultanate 5%; Vijayanagara Empire 3%; Golconda Sultanate 2%; Marwar 2%
+1625,26,83.7,Mughal Empire 56%; Safavid Dynasty 10%; Bijapur Sultanate 5%; Golconda Sultanate 3%; Marwar 2%; Vijayanagara Empire 1%
+1650,28,85.6,Mughal Empire 55%; Safavid Dynasty 11%; Bijapur Sultanate 6%; Golconda Sultanate 4%; Marwar 2%; Vijayanagara Empire 1%
+1675,27,88.8,Mughal Empire 65%; Safavid Dynasty 11%; Khanate of Kalat 4%; Golconda Sultanate 4%; Marwar 2%; Kingdom of Mysore 2%
+1700,25,93.5,Mughal Empire 74%; Safavid Dynasty 11%; Khanate of Kalat 4%; Marwar 2%; Kingdom of Mysore 2%; Maratha lands 1%
+1725,29,92.6,Mughal Empire 62%; Hotaki Dynasty 11%; Nawabs of Bengal 7%; Khanate of Kalat 4%; Maratha Empire 2%; Marwar 2%
+1750,33,64.8,Afsharid Iran 11%; Mughal Empire 11%; Maratha Empire 8%; Nawabs of Bengal 7%; Durrani Empire 5%; Hyderabad State 5%
+1775,34,90.5,Durrani Empire 31%; Maratha Empire 25%; British East India Company 10%; Mughal Empire 6%; Khanate of Kalat 4%; Hyderabad State 4%
+1800,32,92.5,Durrani Empire 31%; Maratha Empire 23%; British East India Company 19%; Mughal Empire 7%; Khanate of Kalat 4%; Hyderabad 4%
+1825,68,92.8,British East India Company 59%; Kabul 11%; Hyderabad 5%; Sikh Empire 5%; Nagpur 5%; Khanate of Kalat 4%
+1850,71,96.7,British East India Company 75%; Emirate of Afghanistan 7%; Hyderabad 5%; Nagpur 5%; Khanate of Kalat 4%; Jammu and Kashmir 4%
+1875,66,97.6,British Raj 75%; Emirate of Afghanistan 13%; Khanate of Kalat 4%; Hyderabad 4%; Jammu and Kashmir 4%; Kingdom of Nepal 3%
+1900,71,98.3,British Raj 80%; Emirate of Afghanistan 13%; Hyderabad 4%; Jammu and Kashmir 4%; Kingdom of Nepal 3%; Kalat 3%
+1925,72,99.9,British Raj 82%; Emirate of Afghanistan 13%; Hyderabad 4%; Jammu and Kashmir 4%; Kingdom of Nepal 3%; Kalat 3%
+1947,75,99.9,British Raj 82%; Kingdom of Afghanistan 13%; Hyderabad 4%; Jammu and Kashmir 4%; Kingdom of Nepal 3%; Kalat 3%

@@ -86,12 +86,12 @@ def main():
     a = argparse.ArgumentParser(); [a.add_argument(k) for k in ('base', 'curated', 'land', 'frames', 'out')]
     a.add_argument('--jobs', type=int, default=max(1, min(4, (os.cpu_count() or 2) - 2))); a = a.parse_args()
     load = lambda p: json.load(open(p, encoding='utf-8'))
-    base, cur = load(a.base)['features'], [f for f in load(a.curated)['features'] if f['geometry']]
-    G = {f['properties']['id']: shapely.make_valid(transform(FWD, shape(f['geometry']))) for f in base + cur}
+    base, cur = load(a.base)['features'], [f for f in load(a.curated)['features'] if f['geometry'] or f['properties'].get('removed')]
+    G = {f['properties']['id']: shapely.make_valid(transform(FWD, shape(f['geometry']))) for f in base + cur if f['geometry']}
     land = shapely.to_wkb(transform(FWD, shape(load(a.land)['features'][0]['geometry']))); jobs = {}
     for fr in load(a.frames)['frames']:
         y = fr['data_year']; on = lambda f: f['properties']['from'] <= y <= f['properties']['to']
-        fixed = [f['properties'] for f in cur if on(f)]; gone = {p['polity'] for p in fixed}
+        fixed = [f['properties'] for f in cur if on(f)]; gone = {p['polity'] for p in fixed}; fixed = [p for p in fixed if not p.get('removed')]
         S = [f['properties'] for f in base if on(f) and not f['properties']['aggregate'] and f['properties']['type'] == 'POLITY' and f['properties']['polity'] not in gone] + fixed
         for p in S:
             e = p.get('edge') or edge_for(y); key = f"{p['id']}|{e}"

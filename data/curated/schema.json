@@ -27,8 +27,6 @@
     "from",
     "to",
     "control",
-    "edge",
-    "confidence",
     "sources"
    ],
    "properties": {
@@ -84,7 +82,8 @@
       "medium",
       "narrow",
       "line"
-     ]
+     ],
+     "description": "optional: left out, softness follows the year"
     },
     "confidence": {
      "enum": [
@@ -115,6 +114,35 @@
       "draft",
       "checked"
      ]
+    },
+    "removed": {
+     "type": "boolean",
+     "description": "true with no geometry: the base rows of this polity are wrong in these years and are left out"
+    },
+    "colour": {
+     "type": "string",
+     "description": "polity slug whose colour to use instead of its own"
+    },
+    "km2": {
+     "type": "number"
+    },
+    "label": {
+     "type": "array",
+     "description": "lon, lat and radius in degrees of the largest circle that fits"
+    },
+    "region": {
+     "type": "boolean"
+    },
+    "wikipedia": {
+     "type": "string"
+    },
+    "spanFrom": {
+     "type": "integer",
+     "description": "first or last year of the whole state, across its records"
+    },
+    "spanTo": {
+     "type": "integer",
+     "description": "first or last year of the whole state, across its records"
     }
    }
   }

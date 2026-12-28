@@ -55,10 +55,10 @@ for s in STATES:
     g = named[id(s)]
     for p in s['parts']:
         if p.startswith('rest:'): g = g.union(polys(left.intersection(GROUP[p[5:]]), 0.03))
-    if s['polity'] == 'kashmir-and-jammu': g = unary_union([Polygon(q.exterior) for q in getattr(g, 'geoms', [g])])   # Gilgit is cut out of the source outline
+    if s['polity'] == 'kashmir-and-jammu' and s['to'] == 1934: g = unary_union([Polygon(q.exterior) for q in getattr(g, 'geoms', [g])])   # the source outline leaves out Gilgit, which was leased from 1935
     g = polys(make_valid(set_precision(g.simplify(0.01), 0.001)), 0.0004)
     kinds = sorted({p.split(':')[0] for p in s['parts']}); a = km2(g)
-    if s['to'] >= 1914:   # the atlas shows 1914
+    if s['to'] >= 1914 and s['frm'] < 1914:   # the atlas shows 1914
         rows.append(dict(state=s['name'], sq_km=round(a), expected_sq_km_unverified=s['area'] or '', ratio=round(a / s['area'], 2) if s['area'] else '',
                          inside_1914_atlas_pct=round(100 * km2(g.intersection(ATLAS)) / a), built_from='+'.join(kinds)))
     src = {'ohm': 'Outline: OpenHistoricalMap (CC0)', 'dist': 'Outline: 2011 districts, DataMeet (CC BY)', 'rest': 'Outline: Joppen, Historical Atlas of India, 1914, plate 33'}
@@ -72,7 +72,7 @@ for s in STATES:
             if a0 > a1: continue
             F.append(dict(type='Feature', properties=dict(id=f"ps-{s['polity']}_{a0}", polity=s['polity'], name=s['name'], **{'from': a0, 'to': a1},
                 control='subordinate', overlord=lord, edge='line' if a0 >= 1859 else 'narrow', confidence='well-documented' if kinds == ['ohm'] else 'reconstructed',
-                dateNote=s['note'], summary=s['summary'], sources=[W + s['page']] + [src[k] for k in kinds], status='draft',
+                dateNote=s['note'], summary=s['summary'], sources=[W + s['page']] + s['src'] + [src[k] for k in kinds], status='draft',
                 spanFrom=span[0], spanTo=span[1], region=True, km2=round(a), label=[round(x, 2), round(y, 2), round(c.length, 2)]), geometry=mapping(g)))
 old = json.load(open(out, encoding='utf-8'))['features'] if os.path.exists(out) else []
 F = [f for f in old if not f['properties']['id'].startswith('ps-')] + F
