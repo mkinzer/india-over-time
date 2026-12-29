@@ -3,10 +3,15 @@
 Interactive map of who controlled what from Afghanistan to Sri Lanka, every 25 years from 600 BCE to 1925, ending in 1947.
 Users can play it as a time-lapse, pause on any frame and zoom in.
 
+**Status: draft.** Dates rest mostly on Wikipedia and many outlines are approximate. Open problems are listed in `data/qa/known_issues.csv`.
+
 **Run it:** `python -m http.server 8733` in this folder, then open http://localhost:8733. Opening `index.html` directly won't work.
 **Test it:** `node --test test/`
 
 `CLAUDE.md` has the settled choices and next steps, and `HANDOFF.md` is the original brief. The reasoning is in `docs/research-brief.md`.
+
+The map data and library come from others under their own licences: see `data/base/ATTRIBUTION.md` and `vendor/maplibre/LICENSE.txt`.
+No licence has been chosen yet for the rest of this repository.
 
 | File | What it is |
 |---|---|

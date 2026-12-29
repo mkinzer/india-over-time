@@ -17,7 +17,7 @@ Soft edges (`data/derived/bands.json`) are worked out from these outlines and th
 - **DataMeet India community**, 2011 district shapes, https://github.com/datameet/maps (`Districts/Census_2011`). The repository states CC BY 4.0
   and the districts folder CC BY 2.5 India; both need credit. Changes: districts merged into states, simplified.
 - **C. Joppen, *Historical Atlas of India* (1914)**, plate 33, public domain, traced in https://github.com/amananandrai/historical-atlas-of-india.
-  Tracing: MIT License, Copyright (c) 2026 Aman Anand Rai. The full licence text is in that repository.
+  Tracing: MIT License, Copyright (c) 2026 Aman Anand Rai. The full licence text is in `LICENSE-atlas-tracings.txt`.
 - Dates: the Wikipedia page, or the *Encyclopaedia Britannica* (1911) article on Wikisource, listed on each record.
 
 ## Corrections and added states (ids starting `fx-`)

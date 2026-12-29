@@ -49,4 +49,5 @@ Play, pause, step and zoom. Reasoning is in `docs/research-brief.md`; `HANDOFF.m
 
 ## Still open for Michael
 - Title: only the browser tab says "India over time" now.
-- Where it should live. It is a local git repository for now and has not been published.
+- A website. The code is public at https://github.com/mkinzer/india-over-time, but the map is not hosted anywhere yet.
+- A licence for the project's own code.
