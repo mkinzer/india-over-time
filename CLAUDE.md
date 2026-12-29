@@ -11,6 +11,8 @@ Play, pause, step and zoom. Reasoning is in `docs/research-brief.md`; `HANDOFF.m
   `audit_coverage.py`. Each script's header gives its arguments. After any change to a shape or date, rerun `build_colours.py`, `build_bands.py` and `audit_coverage.py`; they can run at the same time.
 
 ## Decided by Michael
+- **Public since 29 December 2026.** Code: https://github.com/mkinzer/india-over-time. Map: https://mkinzer.github.io/india-over-time/, served by
+  GitHub Pages from `main`, so **every push to `main` updates the live map**. Run the tests before pushing.
 - **Ends at 1947.** This avoids the disputed modern borders and Indian map law. The last frame shows the eve of independence:
   it reads the data for 1946, because Cliopatria's 1947 rows already show the states after Partition. Add no later frames.
 - **Afghanistan is part of the map**, including in the coverage figures.
@@ -49,5 +51,4 @@ Play, pause, step and zoom. Reasoning is in `docs/research-brief.md`; `HANDOFF.m
 
 ## Still open for Michael
 - Title: only the browser tab says "India over time" now.
-- A website. The code is public at https://github.com/mkinzer/india-over-time, but the map is not hosted anywhere yet.
 - A licence for the project's own code.

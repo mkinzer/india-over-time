@@ -3,6 +3,8 @@
 Interactive map of who controlled what from Afghanistan to Sri Lanka, every 25 years from 600 BCE to 1925, ending in 1947.
 Users can play it as a time-lapse, pause on any frame and zoom in.
 
+**See the map:** https://mkinzer.github.io/india-over-time/
+
 **Status: draft.** Dates rest mostly on Wikipedia and many outlines are approximate. Open problems are listed in `data/qa/known_issues.csv`.
 
 **Run it:** `python -m http.server 8733` in this folder, then open http://localhost:8733. Opening `index.html` directly won't work.
